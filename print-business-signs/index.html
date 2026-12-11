@@ -1,0 +1,1476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M-Print – Free A4 Shop Notices, Warning Signs &amp; Posters | Mahsua Apps</title>
+  <meta name="description" content="Download free, ink-saving A4 black &amp; white printable warning signs, CCTV notices, no smoking posters, shop rules, and custom business notices in Hindi &amp; English. Print ready PDF generator by Mahsua Apps." />
+  <meta name="keywords" content="print for your business, CCTV warning poster PDF in Hindi, no smoking sign A4 print, shop notice board PDF, dukan ke liye warning poster, free printable business signs India, Mahsua Apps" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://apps.mahsua.com/print-business-signs/" />
+  <link rel="icon" href="../favicon.png" type="image/png" />
+
+  <!-- Google Ads -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9351361840615541" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-9351361840615541" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T3YBTXHNJY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-T3YBTXHNJY');
+  </script>
+
+  <!-- Open Graph / SEO -->
+  <meta property="og:title" content="Print for Your Business – Free A4 Shop Notices &amp; Warning Signs" />
+  <meta property="og:description" content="Ink-saving B/W A4 printable posters in Hindi &amp; English. Preview full A4 page and download PDF instantly." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://apps.mahsua.com/print-business-signs/" />
+
+  <!-- Google Fonts for Crisp Hindi (Devanagari) & English Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- html2pdf.js for Client-Side Exact A4 PDF Download -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" defer></script>
+
+  <!-- JSON-LD Structured Data for Google Search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "M-Print – Mahsua Apps",
+    "url": "https://apps.mahsua.com/print-business-signs/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "All",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    },
+    "description": "Free online A4 print-ready business warning signs, shop notices, CCTV posters, and custom notice generator in Hindi and English."
+  }
+  </script>
+
+  <style>
+    :root {
+      /* Mahsua Signature Palette (Pink, Blue, Green) + Clean Light/Dark Mode */
+      --pink: #ec4899;
+      --blue: #2563eb;
+      --green: #10b981;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+      --radius: 14px;
+    }
+
+    body.dark {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #1e293b;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: #334155;
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      transition: background-color 0.2s, color 0.2s;
+    }
+
+    /* Top Brand Accent Bar */
+    .brand-bar {
+      height: 4px;
+      background: linear-gradient(90deg, var(--pink), var(--blue), var(--green));
+    }
+
+    /* Header */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 1.15rem;
+    }
+
+    .logo-badge {
+      background: linear-gradient(135deg, var(--pink), var(--blue));
+      color: #fff;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-outline {
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: 0.15s;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 24px 20px 60px;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      max-width: 780px;
+      margin: 10px auto 24px;
+    }
+
+    .hero-pill {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.12);
+      color: var(--green);
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(90deg, var(--pink), var(--blue));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    /* AdSense Responsive Slot Container (Safe Spacing) */
+    .ad-slot-wrapper {
+      margin: 24px auto;
+      text-align: center;
+      max-width: 970px;
+    }
+
+    .ad-label {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .ad-placeholder {
+      background: var(--surface-alt);
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+      min-height: 90px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      padding: 12px;
+    }
+
+    /* Category Filters + Search */
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+
+    .pill:hover {
+      border-color: var(--blue);
+      color: var(--text);
+    }
+
+    .pill.active {
+      background: var(--blue);
+      color: #fff;
+      border-color: var(--blue);
+    }
+
+    .search-box {
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.9rem;
+      min-width: 240px;
+    }
+
+    /* Poster Card Grid */
+    .poster-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+      gap: 22px;
+    }
+
+    .poster-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+      cursor: pointer;
+    }
+
+    .poster-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--pink);
+    }
+
+    /* Miniature A4 Aspect Ratio Thumbnail */
+    .thumb-stage {
+      background: #e2e8f0;
+      padding: 16px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 290px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    body.dark .thumb-stage {
+      background: #1e293b;
+    }
+
+    .a4-mini {
+      width: 210px;
+      height: 297px;
+      background: #ffffff;
+      color: #000000;
+      border: 2px solid #000;
+      padding: 12px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+      transform: scale(0.84);
+      transform-origin: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: center;
+      font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
+      pointer-events: none;
+    }
+
+    .mini-header {
+      border: 2px solid #000;
+      padding: 4px;
+      font-weight: 800;
+      font-size: 11px;
+      letter-spacing: 0.4px;
+    }
+
+    .mini-icon {
+      font-size: 38px;
+      line-height: 1;
+      margin: 4px 0;
+    }
+
+    .mini-hi {
+      font-weight: 800;
+      font-size: 12.5px;
+      line-height: 1.35;
+    }
+
+    .mini-en {
+      font-weight: 700;
+      font-size: 9.5px;
+      color: #222;
+      line-height: 1.3;
+    }
+
+    .mini-box {
+      border: 1.5px dashed #000;
+      padding: 5px;
+      font-size: 9px;
+      font-weight: 700;
+    }
+
+    .mini-footer {
+      border-top: 1px solid #000;
+      padding-top: 4px;
+      font-size: 8px;
+      font-weight: 700;
+    }
+
+    .card-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .card-tags {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--surface-alt);
+      color: var(--text-muted);
+    }
+
+    .tag.ink {
+      background: rgba(16, 185, 129, 0.12);
+      color: var(--green);
+    }
+
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .card-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      flex: 1;
+    }
+
+    .btn-primary {
+      width: 100%;
+      background: linear-gradient(90deg, var(--blue), #1d4ed8);
+      color: #fff;
+      border: none;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: opacity 0.15s;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+    }
+
+    .btn-pink {
+      background: linear-gradient(90deg, var(--pink), #db2777);
+    }
+
+    .btn-green {
+      background: linear-gradient(90deg, var(--green), #059669);
+    }
+
+    /* Full-Page A4 Preview Modal */
+    .preview-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.85);
+      z-index: 100;
+      overflow-y: auto;
+      padding: 16px;
+    }
+
+    .preview-modal.open {
+      display: block;
+    }
+
+    .preview-shell {
+      max-width: 920px;
+      margin: 0 auto;
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    }
+
+    .preview-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .toolbar-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-action {
+      padding: 10px 18px;
+      border-radius: 10px;
+      border: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #fff;
+    }
+
+    /* Customizer Strip inside Preview */
+    .customizer-bar {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin: 16px 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+    }
+
+    .customizer-bar label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .customizer-bar input,
+    .customizer-bar textarea {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.88rem;
+    }
+
+    /* Theme Swatches inside Customizer */
+    .theme-swatches {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .swatch-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 2px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+
+    .swatch-btn.active {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+    }
+
+    .swatch-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 1.5px solid #000;
+      display: inline-block;
+    }
+
+    /* Exact A4 Sheet Rendering Area (210mm x 297mm) */
+    .a4-viewport {
+      background: #cbd5e1;
+      padding: 20px 10px;
+      border-radius: 12px;
+      overflow-x: auto;
+      display: block;
+    }
+
+    #a4-sheet {
+      --sheet-ink: #000000;
+      --sheet-accent: #000000;
+      width: 210mm;
+      height: 296.5mm;
+      min-height: 296.5mm;
+      max-height: 296.5mm;
+      background: #ffffff;
+      color: var(--sheet-ink);
+      padding: 10mm 11mm 7mm;
+      margin: 0 auto;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
+      overflow: hidden;
+    }
+
+    #a4-sheet.theme-bw { --sheet-ink: #000000; --sheet-accent: #000000; }
+    #a4-sheet.theme-pink { --sheet-ink: #000000; --sheet-accent: #db2777; }
+    #a4-sheet.theme-green { --sheet-ink: #000000; --sheet-accent: #059669; }
+    #a4-sheet.theme-blue { --sheet-ink: #000000; --sheet-accent: #2563eb; }
+
+    .sheet-frame {
+      border: 4.5px solid var(--sheet-ink);
+      border-radius: 14px;
+      flex: 1;
+      padding: 10mm 12mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: center;
+      background: #ffffff;
+    }
+
+    .sheet-header {
+      border: 3.5px solid var(--sheet-accent);
+      border-radius: 10px;
+      padding: 10px 18px;
+      background: #ffffff;
+    }
+
+    .sheet-header-hi {
+      font-size: 32pt;
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--sheet-accent);
+    }
+
+    .sheet-header-en {
+      font-size: 16pt;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      color: var(--sheet-ink);
+      margin-top: 2px;
+    }
+
+    .sheet-graphic {
+      margin: 10px auto 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: var(--sheet-accent);
+    }
+
+    .sheet-graphic svg {
+      width: 74mm;
+      height: auto;
+      max-height: 74mm;
+      display: block;
+    }
+
+    .mini-icon {
+      color: #000000;
+    }
+
+    .mini-icon svg {
+      width: 56px;
+      height: 48px;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .sheet-main-hi {
+      font-size: 29pt;
+      font-weight: 800;
+      line-height: 1.3;
+      color: var(--sheet-accent);
+      margin: 8px 0 6px;
+    }
+
+    .sheet-main-en {
+      font-size: 17.5pt;
+      font-weight: 700;
+      line-height: 1.32;
+      color: var(--sheet-ink);
+      margin-bottom: 8px;
+    }
+
+    .sheet-sub-box {
+      border: 3px dashed var(--sheet-accent);
+      border-radius: 10px;
+      padding: 11px 16px;
+      margin: 6px 0;
+      background: #ffffff;
+    }
+
+    .sheet-sub-hi {
+      font-size: 18.5pt;
+      font-weight: 800;
+      line-height: 1.35;
+      color: var(--sheet-ink);
+    }
+
+    .sheet-sub-en {
+      font-size: 13pt;
+      font-weight: 700;
+      color: var(--sheet-ink);
+      margin-top: 4px;
+    }
+
+    .sheet-copyright {
+      text-align: center;
+      font-size: 8.5pt;
+      font-weight: 600;
+      color: #94a3b8;
+      margin-top: 4px;
+      letter-spacing: 0.3px;
+    }
+
+    /* Rate List Table inside A4 Sheet */
+    .sheet-rate-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0;
+      text-align: left;
+    }
+
+    .sheet-rate-table th,
+    .sheet-rate-table td {
+      border: 2.5px solid #000;
+      padding: 10px 12px;
+      font-size: 14pt;
+      font-weight: 700;
+      color: #000;
+    }
+
+    .sheet-rate-table th {
+      font-size: 15pt;
+      font-weight: 800;
+      background: #f3f4f6;
+    }
+
+    .sheet-footer {
+      border-top: 3px solid var(--sheet-ink);
+      padding-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 16pt;
+      font-weight: 800;
+      color: var(--sheet-ink);
+    }
+
+    .bottom-preview-bar {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* SEO Content & FAQ Section for Organic Google Traffic */
+    .seo-section {
+      margin-top: 56px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+
+    .seo-section h2 {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+    }
+
+    .seo-section h3 {
+      font-size: 1.08rem;
+      margin: 18px 0 6px;
+      color: var(--blue);
+    }
+
+    .seo-section p, .seo-section li {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-bottom: 8px;
+    }
+
+    .seo-section ul {
+      padding-left: 20px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 28px 20px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    footer a {
+      color: var(--blue);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* Print Media Query for Direct Browser Printing */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+      html, body {
+        width: 210mm;
+        height: 296.5mm;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+        overflow: hidden !important;
+      }
+      body > *:not(#previewModal) {
+        display: none !important;
+      }
+      #previewModal {
+        position: static !important;
+        display: block !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        background: #ffffff !important;
+        overflow: visible !important;
+      }
+      .preview-shell {
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        background: #ffffff !important;
+      }
+      .preview-toolbar,
+      .customizer-bar,
+      .bottom-preview-bar,
+      .preview-shell .ad-slot-wrapper {
+        display: none !important;
+      }
+      .a4-viewport {
+        padding: 0 !important;
+        margin: 0 !important;
+        background: #ffffff !important;
+        border-radius: 0 !important;
+        display: block !important;
+        overflow: visible !important;
+      }
+      #a4-sheet {
+        width: 210mm !important;
+        height: 296.5mm !important;
+        min-height: 296.5mm !important;
+        max-height: 296.5mm !important;
+        padding: 11mm !important;
+        margin: 0 !important;
+        box-shadow: none !important;
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="brand-bar"></div>
+
+  <header>
+    <div class="nav-container">
+      <a href="https://apps.mahsua.com" class="logo" style="gap: 8px;">
+        <img src="../favicon.png" alt="M" style="width: 34px; height: 34px; border-radius: 8px; object-fit: contain;" onerror="this.style.display='none'" />
+        <span style="font-size: 1.35rem; font-weight: 800; letter-spacing: -0.3px;">Print</span>
+        <span class="logo-badge" style="font-size: 0.72rem; padding: 3px 8px;">M-Print</span>
+      </a>
+      <div class="nav-actions">
+        <a href="https://apps.mahsua.com" class="btn-outline">All Tools</a>
+        <button class="btn-outline" id="themeToggle" aria-label="Toggle Dark Mode">Dark Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-pill">100% Free &bull; Ink-Saving B/W A4 Print Ready &bull; Hindi + English</div>
+      <h1>M-Print: <span>Shop Notices &amp; Warning Signs</span></h1>
+      <p>Click any poster card below to preview the full A4 sheet, customize your shop name if needed, and download a crisp print-ready PDF in one click.</p>
+    </section>
+
+    <!-- AdSense Top Banner Slot -->
+    <div class="ad-slot-wrapper">
+      <div class="ad-label">Advertisement</div>
+      <div class="ad-placeholder">
+        <!-- Replace this block with your Google AdSense Responsive Horizontal Ad Unit -->
+        Google AdSense Responsive Banner (728x90 / Auto)
+      </div>
+    </div>
+
+    <!-- Category Filters & Search -->
+    <div class="controls-bar">
+      <div class="filter-pills" id="filterPills">
+        <button class="pill active" data-cat="all">All Signs</button>
+        <button class="pill" data-cat="security">Security &amp; CCTV</button>
+        <button class="pill" data-cat="rules">Shop &amp; Counter Rules</button>
+        <button class="pill" data-cat="safety">Health &amp; Safety</button>
+        <button class="pill" data-cat="rates">Rate Lists &amp; Custom</button>
+      </div>
+      <input type="search" id="searchInput" class="search-box" placeholder="Search CCTV, No Smoking, Credit..." />
+    </div>
+
+    <!-- Poster Cards Grid -->
+    <section class="poster-grid" id="posterGrid"></section>
+
+    <!-- AdSense Mid-Page Banner Slot -->
+    <div class="ad-slot-wrapper" style="margin-top: 36px;">
+      <div class="ad-label">Advertisement</div>
+      <div class="ad-placeholder">
+        <!-- Replace this block with your Google AdSense In-Feed / Multiplex Ad Unit -->
+        Google AdSense Responsive Unit
+      </div>
+    </div>
+
+    <!-- SEO & Organic Traffic Section -->
+    <section class="seo-section">
+      <h2>Free Printable A4 Warning Signs &amp; Shop Notice Board PDFs (Hindi &amp; English)</h2>
+      <p><strong>Print for Your Business</strong> by Mahsua Apps helps shopkeepers, cyber cafes, CSC centers, clinics, schools, and offices download ready-to-print A4 notices without wasting printer toner or ink. Every poster is designed on a clean white background with bold black borders and high-contrast Hindi and English typography.</p>
+
+      <h3>Popular Printable Posters Included:</h3>
+      <ul>
+        <li><strong>CCTV Surveillance &amp; Do Not Touch Poster PDF:</strong> Bilingual notice warning visitors that they are under CCTV camera surveillance and should not touch items without permission.</li>
+        <li><strong>Check Details Before Printing / Form Submission Notice:</strong> Essential sign for cyber cafes, digital seva kendras, and photocopy shops to prevent customer disputes.</li>
+        <li><strong>No Smoking Area Sign A4 Print:</strong> Clear prohibition poster in Hindi (धूम्रपान निषेध क्षेत्र) and English for shops, waiting rooms, and offices.</li>
+        <li><strong>No Credit / Cash &amp; UPI Only Board:</strong> Polite counter notice (कृपया उधार न मांगें — केवल नकद या UPI) for retail stores.</li>
+        <li><strong>Custom A4 Notice Maker:</strong> Type your own Hindi or English heading, message, and shop name to generate a custom ink-saving A4 PDF instantly.</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Full-Page A4 Preview Modal -->
+  <div class="preview-modal" id="previewModal" role="dialog" aria-modal="true">
+    <div class="preview-shell">
+      <!-- Top Action Bar -->
+      <div class="preview-toolbar">
+        <button class="btn-outline" id="closeModalBtn">&larr; Back to All Posters</button>
+        <div class="toolbar-buttons">
+          <button class="btn-action btn-green" onclick="downloadCurrentPDF()">Download A4 PDF</button>
+          <button class="btn-action btn-primary" onclick="printCurrentSheet()">Print Directly</button>
+        </div>
+      </div>
+
+      <!-- AdSense Preview Top Slot (With safe 20px spacing from buttons) -->
+      <div class="ad-slot-wrapper" style="margin: 20px auto;">
+        <div class="ad-label">Advertisement</div>
+        <div class="ad-placeholder" style="min-height: 70px;">
+          Google AdSense Preview Top Responsive Slot
+        </div>
+      </div>
+
+      <!-- Optional Shop Name / Custom Text Editor -->
+      <div class="customizer-bar" id="customizerBar">
+        <div style="grid-column: 1 / -1;">
+          <label>Print Color Theme (White Background — Ink-Saving)</label>
+          <div class="theme-swatches" id="themeSwatches">
+            <button type="button" class="swatch-btn active" data-theme="bw"><span class="swatch-dot" style="background:#000000;"></span>Black / White</button>
+            <button type="button" class="swatch-btn" data-theme="pink"><span class="swatch-dot" style="background:#db2777;"></span>Black / Pink</button>
+            <button type="button" class="swatch-btn" data-theme="green"><span class="swatch-dot" style="background:#059669;"></span>Black / Green</button>
+            <button type="button" class="swatch-btn" data-theme="blue"><span class="swatch-dot" style="background:#2563eb;"></span>Black / Blue</button>
+          </div>
+        </div>
+        <div>
+          <label for="shopNameInput">Shop / Business Name (Footer)</label>
+          <input type="text" id="shopNameInput" value="MAHSUA DIGITAL" placeholder="Enter your shop name" />
+        </div>
+        <div>
+          <label for="shopContactInput">Phone / Tagline (Optional)</label>
+          <input type="text" id="shopContactInput" value="9752107808 | @mahsua" placeholder="Phone or location" />
+        </div>
+        <div id="customTitleWrap" style="display:none;">
+          <label for="customTitleInput">Custom Poster Heading</label>
+          <input type="text" id="customTitleInput" value="आवश्यक सूचना / IMPORTANT NOTICE" />
+        </div>
+        <div id="customBodyWrap" style="display:none;">
+          <label for="customBodyInput">Custom Message (Hindi / English)</label>
+          <textarea id="customBodyInput" rows="2">कृपया शांति बनाए रखें और अपनी बारी की प्रतीक्षा करें।&#10;Please maintain silence and wait for your turn.</textarea>
+        </div>
+      </div>
+
+      <!-- Full A4 Sheet Preview -->
+      <div class="a4-viewport">
+        <div id="a4-sheet">
+          <!-- Dynamically populated A4 poster -->
+        </div>
+      </div>
+
+      <!-- Bottom Action Bar (Right below the A4 preview) -->
+      <div class="bottom-preview-bar">
+        <span style="font-size:0.9rem; color:var(--text-muted); font-weight:600;">Ready for A4 Black &amp; White Printing (210mm &times; 297mm)</span>
+        <div class="toolbar-buttons">
+          <button class="btn-action btn-green" onclick="downloadCurrentPDF()">Download A4 PDF</button>
+          <button class="btn-action btn-primary" onclick="printCurrentSheet()">Print Directly</button>
+        </div>
+      </div>
+
+      <!-- AdSense Preview Bottom Slot -->
+      <div class="ad-slot-wrapper" style="margin: 22px auto 4px;">
+        <div class="ad-label">Advertisement</div>
+        <div class="ad-placeholder" style="min-height: 70px;">
+          Google AdSense Preview Bottom Responsive Slot
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 <a href="https://mahsua.com">MAHSUA</a> &bull; Built by <a href="https://apps.mahsua.com">Mahsua Apps</a></p>
+  </footer>
+
+  <script>
+    const POSTERS = [
+      {
+        id: 'cctv-warning',
+        category: 'security',
+        title: 'CCTV Surveillance & Do Not Touch',
+        desc: 'Ink-saving warning poster in Hindi & English with large CCTV graphic and do-not-touch notice.',
+        headerHi: 'सूचना / चेतावनी',
+        headerEn: 'NOTICE / WARNING',
+        svg: `<svg width="175" height="125" viewBox="0 0 220 150" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M25 55 L145 25 L165 80 L45 110 Z" fill="#fff"/>
+                <rect x="148" y="38" width="28" height="32" rx="4" transform="rotate(-14 148 38)" fill="#fff"/>
+                <circle cx="176" cy="50" r="7" fill="currentColor"/>
+                <path d="M75 102 L75 135 L30 135"/>
+                <path d="M25 120 L25 148"/>
+                <path d="M95 96 C105 115, 118 115, 125 90" stroke-width="4.5"/>
+              </svg>`,
+        mainHi: 'आप सी.सी.टी.वी. की निगरानी में हैं',
+        mainEn: 'YOU ARE UNDER CCTV SURVEILLANCE',
+        subHi: 'बिना अनुमति किसी भी वस्तु को न छुएं',
+        subEn: 'DO NOT TOUCH ANYTHING WITHOUT PERMISSION'
+      },
+      {
+        id: 'verify-before-print',
+        category: 'rules',
+        title: 'Check Details Before Printing / Submission',
+        desc: 'Essential notice for cyber cafes, CSC centers, and photocopy shops before final print or form submit.',
+        headerHi: 'आवश्यक सूचना',
+        headerEn: 'IMPORTANT NOTICE',
+        svg: `<svg width="140" height="120" viewBox="0 0 160 140" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="28" y="14" width="84" height="110" rx="8" fill="#fff"/>
+                <line x1="46" y1="40" x2="92" y2="40"/>
+                <line x1="46" y1="62" x2="92" y2="62"/>
+                <line x1="46" y1="84" x2="74" y2="84"/>
+                <circle cx="108" cy="96" r="24" fill="#fff"/>
+                <polyline points="97,96 105,104 120,88"/>
+              </svg>`,
+        mainHi: 'प्रिंट या फॉर्म सबमिट करने से पहले अपनी जानकारी स्वयं जांच लें।',
+        mainEn: 'Please check all details carefully before printing or final submission.',
+        subHi: 'बाद में किसी भी गलती की जिम्मेदारी ग्राहक की होगी।',
+        subEn: 'The shop is not responsible for errors afterward.'
+      },
+      {
+        id: 'no-smoking',
+        category: 'safety',
+        title: 'No Smoking Area Warning',
+        desc: 'Clear ink-saving prohibition sign in Hindi & English for shops, offices, and waiting areas.',
+        headerHi: 'चेतावनी / WARNING',
+        headerEn: 'STRICTLY PROHIBITED',
+        svg: `<svg width="240" height="240" viewBox="0 0 160 160" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="80" cy="80" r="66" fill="#fff" stroke-width="9"/>
+                <rect x="34" y="74" width="72" height="15" fill="#fff" stroke-width="5.5"/>
+                <rect x="112" y="74" width="15" height="15" fill="currentColor" stroke-width="4"/>
+                <path d="M119 64 C119 52, 130 52, 130 40" stroke-width="5"/>
+                <path d="M128 60 C128 50, 136 50, 136 42" stroke-width="4"/>
+                <line x1="33" y1="33" x2="127" y2="127" stroke-width="10"/>
+              </svg>`,
+        mainHi: 'धूम्रपान निषेध क्षेत्र',
+        mainEn: 'NO SMOKING AREA',
+        subHi: 'यहाँ बीड़ी, सिगरेट या तम्बाकू का सेवन सख्त मना है।',
+        subEn: 'Smoking is strictly prohibited inside and around these premises.'
+      },
+      {
+        id: 'no-credit-upi',
+        category: 'rules',
+        title: 'No Credit / Cash & UPI Only',
+        desc: 'Polite counter sign requesting cash or UPI payment only.',
+        headerHi: 'कृपया ध्यान दें',
+        headerEn: 'KIND ATTENTION',
+        svg: `<svg width="140" height="120" viewBox="0 0 160 140" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="20" y="25" width="120" height="90" rx="12" fill="#fff"/>
+                <text x="80" y="84" text-anchor="middle" font-size="52" font-weight="800" fill="currentColor" stroke="none">₹</text>
+              </svg>`,
+        mainHi: 'कृपया उधार न मांगें',
+        mainEn: 'NO CREDIT PLEASE',
+        subHi: 'पेमेंट केवल नकद (Cash) या UPI से करें। धन्यवाद!',
+        subEn: 'Please pay via Cash or UPI only. Thank you!'
+      },
+      {
+        id: 'remove-footwear',
+        category: 'rules',
+        title: 'Please Remove Footwear Outside',
+        desc: 'Clean A4 sign for shops, clinics, computer labs, and coaching centers.',
+        headerHi: 'सूचना / NOTICE',
+        headerEn: 'KEEP CLEAN',
+        svg: `<svg width="140" height="120" viewBox="0 0 160 140" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M25 95 L135 95 L135 112 L25 112 Z" fill="#fff"/>
+                <path d="M35 95 C35 65, 65 55, 85 75 L125 82 C132 84, 135 90, 135 95" fill="#fff"/>
+              </svg>`,
+        mainHi: 'कृपया अपने जूते-चप्पल बाहर उतारें',
+        mainEn: 'PLEASE REMOVE YOUR FOOTWEAR OUTSIDE',
+        subHi: 'स्वच्छता बनाए रखने में हमारा सहयोग करें।',
+        subEn: 'Thank you for helping us keep the premises clean.'
+      },
+      {
+        id: 'staff-only',
+        category: 'security',
+        title: 'Staff Only / Do Not Enter',
+        desc: 'Restrict unauthorized entry behind counters or inside server/office rooms.',
+        headerHi: 'प्रवेश वर्जित',
+        headerEn: 'RESTRICTED AREA',
+        svg: `<svg width="140" height="125" viewBox="0 0 160 140" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="80,14 146,124 14,124" fill="#fff"/>
+                <line x1="80" y1="52" x2="80" y2="88" stroke-width="8"/>
+                <circle cx="80" cy="106" r="4.5" fill="currentColor"/>
+              </svg>`,
+        mainHi: 'केवल स्टाफ के लिए',
+        mainEn: 'STAFF ONLY',
+        subHi: 'बिना अनुमति अंदर आना सख्त मना है।',
+        subEn: 'Authorized personnel only. Do not enter without permission.'
+      },
+      {
+        id: 'photocopy-rate-list',
+        category: 'rates',
+        title: 'Photocopy & Print Rate List (A4)',
+        desc: 'Ready-to-print B/W rate list for Photocopy, Colour Print, and WhatsApp/Email printing.',
+        isRateList: true,
+        headerHi: 'फोटोकॉपी एवं प्रिंट रेट लिस्ट',
+        headerEn: 'PHOTOCOPY & PRINT PRICE LIST',
+        rates: [
+          ['फोटोकॉपी (Photocopy)', '₹5 में 2 पेज'],
+          ['कलर फोटोकॉपी (Colour Photocopy)', '₹10 में 1 पेज'],
+          ['व्हाट्सएप / ऑनलाइन B/W प्रिंट', '₹7 – ₹10 प्रति पेज'],
+          ['व्हाट्सएप / ऑनलाइन कलर प्रिंट', '₹10 – ₹15 प्रति पेज']
+        ],
+        subHi: 'विशेष सूचना: फोटो या डॉक्यूमेंट एडिट और प्रिंट करने पर ₹5 से ₹20 तक अतिरिक्त चार्ज लगेंगे।',
+        subEn: 'ज़्यादा प्रिंट करवाने पर एक्स्ट्रा डिस्काउंट दिया जाएगा।'
+      },
+      {
+        id: 'custom-poster',
+        category: 'rates',
+        title: 'Create Your Own Custom A4 Notice',
+        desc: 'Type your own Hindi or English notice heading and message, preview A4 sheet, and download PDF.',
+        isCustom: true,
+        headerHi: 'आवश्यक सूचना',
+        headerEn: 'IMPORTANT NOTICE',
+        svg: `<svg width="130" height="115" viewBox="0 0 160 140" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="26" y="16" width="90" height="108" rx="8" fill="#fff"/>
+                <path d="M96 92 L134 54 L146 66 L108 104 L92 108 Z" fill="#fff"/>
+              </svg>`,
+        mainHi: 'कृपया शांति बनाए रखें और अपनी बारी की प्रतीक्षा करें।',
+        mainEn: 'Please maintain silence and wait for your turn.',
+        subHi: 'आपका सहयोग प्रार्थनीय है।',
+        subEn: 'Thank you for your cooperation.'
+      }
+    ];
+
+    let activeCategory = 'all';
+    let currentPoster = POSTERS[0];
+
+    const posterGrid = document.getElementById('posterGrid');
+    const previewModal = document.getElementById('previewModal');
+    const a4Sheet = document.getElementById('a4-sheet');
+    const shopNameInput = document.getElementById('shopNameInput');
+    const shopContactInput = document.getElementById('shopContactInput');
+    const customTitleWrap = document.getElementById('customTitleWrap');
+    const customBodyWrap = document.getElementById('customBodyWrap');
+    const customTitleInput = document.getElementById('customTitleInput');
+    const customBodyInput = document.getElementById('customBodyInput');
+
+    function renderGrid() {
+      const query = document.getElementById('searchInput').value.trim().toLowerCase();
+      posterGrid.innerHTML = '';
+
+      const filtered = POSTERS.filter(p => {
+        const matchCat = activeCategory === 'all' || p.category === activeCategory;
+        const matchSearch = !query ||
+          p.title.toLowerCase().includes(query) ||
+          p.desc.toLowerCase().includes(query) ||
+          (p.mainHi && p.mainHi.toLowerCase().includes(query)) ||
+          (p.mainEn && p.mainEn.toLowerCase().includes(query));
+        return matchCat && matchSearch;
+      });
+
+      filtered.forEach(poster => {
+        const card = document.createElement('article');
+        card.className = 'poster-card';
+        card.onclick = () => openPreview(poster);
+
+        const miniMiddle = poster.isRateList
+          ? `<div class="mini-hi" style="font-size:10px; text-align:left; border:1px solid #000; padding:4px;">
+1. Photocopy: ₹5 / 2 Pg<br>
+2. Colour Copy: ₹10 / Pg<br>
+3. Online B/W: ₹7–₹10<br>
+4. Online Colour: ₹10–₹15
+             </div>`
+          : `<div class="mini-icon">${poster.svg.replace('width="175"', 'width="56"').replace('height="125"', 'height="42"').replace('width="140"', 'width="50"').replace('height="120"', 'height="42"').replace('width="145"', 'width="50"').replace('height="145"', 'height="50"').replace('width="140"', 'width="50"').replace('height="125"', 'height="44"').replace('width="130"', 'width="48"').replace('height="115"', 'height="42"')}</div>
+             <div class="mini-hi">${poster.mainHi}</div>
+             <div class="mini-en">${poster.mainEn}</div>`;
+
+        card.innerHTML = `
+          <div class="thumb-stage">
+            <div class="a4-mini">
+              <div class="mini-header">${poster.headerHi}<br><span style="font-size:8px;">${poster.headerEn}</span></div>
+              ${miniMiddle}
+              <div class="mini-box">${poster.subHi}</div>
+              <div class="mini-footer">MAHSUA DIGITAL &bull; A4 B/W PRINT</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-tags">
+              <span class="tag ink">Ink-Saving B/W</span>
+              <span class="tag">Hindi + English</span>
+            </div>
+            <h2 class="card-title">${poster.title}</h2>
+            <p class="card-desc">${poster.desc}</p>
+            <button type="button" class="btn-primary ${poster.isCustom ? 'btn-pink' : ''}">
+              ${poster.isCustom ? 'Customize &amp; Download PDF' : 'Preview &amp; Download PDF'}
+            </button>
+          </div>
+        `;
+        posterGrid.appendChild(card);
+      });
+    }
+
+    function renderA4Sheet() {
+      const shopName = shopNameInput.value.trim() || 'MAHSUA DIGITAL';
+      const shopContact = shopContactInput.value.trim();
+
+      let headerHi = currentPoster.headerHi;
+      let headerEn = currentPoster.headerEn;
+      let bodyHTML = '';
+
+      if (currentPoster.isCustom) {
+        const lines = customBodyInput.value.split('\n');
+        headerHi = customTitleInput.value || 'आवश्यक सूचना';
+        headerEn = 'NOTICE';
+        bodyHTML = `
+          <div class="sheet-graphic">${currentPoster.svg}</div>
+          <div class="sheet-main-hi" style="font-size:24pt;">${escapeHTML(lines[0] || '')}</div>
+          <div class="sheet-main-en" style="font-size:16pt;">${escapeHTML(lines.slice(1).join(' '))}</div>
+        `;
+      } else if (currentPoster.isRateList) {
+        const rows = currentPoster.rates.map(r => `
+          <tr>
+            <td>${r[0]}</td>
+            <td style="text-align:right; font-size:16pt; font-weight:800;">${r[1]}</td>
+          </tr>
+        `).join('');
+        bodyHTML = `
+          <table class="sheet-rate-table">
+            <thead>
+              <tr>
+                <th>सेवा (Service)</th>
+                <th style="text-align:right;">दर (Rate)</th>
+              </tr>
+            </thead>
+            <tbody>${rows}</tbody>
+          </table>
+        `;
+      } else {
+        bodyHTML = `
+          <div class="sheet-graphic">${currentPoster.svg}</div>
+          <div class="sheet-main-hi">${currentPoster.mainHi}</div>
+          <div class="sheet-main-en">${currentPoster.mainEn}</div>
+        `;
+      }
+
+      a4Sheet.innerHTML = `
+        <div class="sheet-frame">
+          <div class="sheet-header">
+            <div class="sheet-header-hi">${escapeHTML(headerHi)}</div>
+            <div class="sheet-header-en">${escapeHTML(headerEn)}</div>
+          </div>
+
+          <div>${bodyHTML}</div>
+
+          <div class="sheet-sub-box">
+            <div class="sheet-sub-hi">${currentPoster.subHi}</div>
+            <div class="sheet-sub-en">${currentPoster.subEn}</div>
+          </div>
+
+          <div class="sheet-footer">
+            <span>${escapeHTML(shopName)}</span>
+            <span>${escapeHTML(shopContact)}</span>
+          </div>
+        </div>
+        <div class="sheet-copyright">&copy; 2026 M-Print &bull; apps.mahsua.com</div>
+      `;
+    }
+
+    function openPreview(poster) {
+      currentPoster = poster;
+      customTitleWrap.style.display = poster.isCustom ? 'block' : 'none';
+      customBodyWrap.style.display = poster.isCustom ? 'block' : 'none';
+      renderA4Sheet();
+      previewModal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closePreview() {
+      previewModal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    // Print Color Theme Switcher
+    let activeSheetTheme = 'bw';
+    a4Sheet.classList.add('theme-bw');
+    document.getElementById('themeSwatches').addEventListener('click', (e) => {
+      const btn = e.target.closest('.swatch-btn');
+      if (!btn) return;
+      document.querySelectorAll('.swatch-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeSheetTheme = btn.dataset.theme;
+      a4Sheet.classList.remove('theme-bw', 'theme-pink', 'theme-green', 'theme-blue');
+      a4Sheet.classList.add(`theme-${activeSheetTheme}`);
+    });
+
+    function createExactA4Clone() {
+      const element = document.getElementById('a4-sheet');
+      const clone = element.cloneNode(true);
+      clone.removeAttribute('id');
+      clone.className = `theme-${activeSheetTheme}`;
+      clone.style.width = '794px';
+      clone.style.height = '1122px';
+      clone.style.minHeight = '1122px';
+      clone.style.maxHeight = '1122px';
+      clone.style.margin = '0';
+      clone.style.boxShadow = 'none';
+      clone.style.boxSizing = 'border-box';
+      return clone;
+    }
+
+    async function downloadCurrentPDF() {
+      if (!window.html2pdf && !window.html2canvas) {
+        printCurrentSheet();
+        return;
+      }
+
+      const stage = document.createElement('div');
+      stage.style.position = 'fixed';
+      stage.style.left = '0';
+      stage.style.top = '0';
+      stage.style.width = '794px';
+      stage.style.height = '1122px';
+      stage.style.margin = '0';
+      stage.style.padding = '0';
+      stage.style.background = '#ffffff';
+      stage.style.zIndex = '-9999';
+      stage.style.overflow = 'hidden';
+
+      const clone = createExactA4Clone();
+      stage.appendChild(clone);
+      document.body.appendChild(stage);
+
+      try {
+        if (window.html2canvas && window.jspdf && window.jspdf.jsPDF) {
+          const canvas = await window.html2canvas(clone, {
+            scale: 2,
+            useCORS: true,
+            backgroundColor: '#ffffff',
+            width: 794,
+            height: 1122,
+            windowWidth: 794,
+            windowHeight: 1122,
+            scrollX: 0,
+            scrollY: 0,
+            x: 0,
+            y: 0
+          });
+          const imgData = canvas.toDataURL('image/jpeg', 0.98);
+          const pdf = new window.jspdf.jsPDF({ unit: 'mm', format: 'a4', orientation: 'portrait' });
+          pdf.addImage(imgData, 'JPEG', 0, 0, 210, 297);
+          pdf.save(`${currentPoster.id}-a4-print.pdf`);
+        } else {
+          await html2pdf().set({
+            margin: 0,
+            filename: `${currentPoster.id}-a4-print.pdf`,
+            image: { type: 'jpeg', quality: 0.98 },
+            html2canvas: { scale: 2, useCORS: true, width: 794, height: 1122, windowWidth: 794, windowHeight: 1122, scrollX: 0, scrollY: 0, x: 0, y: 0, backgroundColor: '#ffffff' },
+            jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
+          }).from(clone).save();
+        }
+      } finally {
+        stage.remove();
+      }
+    }
+
+    function printCurrentSheet() {
+      const sheetHTML = document.getElementById('a4-sheet').outerHTML;
+      const styles = Array.from(document.querySelectorAll('style')).map(s => s.innerHTML).join('\n');
+      const printWin = window.open('', '_blank', 'width=850,height=1100');
+      if (!printWin) {
+        window.print();
+        return;
+      }
+      printWin.document.open();
+      printWin.document.write(`<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>M-Print - ${currentPoster.title}</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    ${styles}
+    @page { size: A4 portrait; margin: 0; }
+    html, body {
+      width: 210mm;
+      height: 296.5mm;
+      margin: 0 !important;
+      padding: 0 !important;
+      background: #ffffff !important;
+      overflow: hidden !important;
+    }
+    #a4-sheet {
+      margin: 0 !important;
+      box-shadow: none !important;
+    }
+  </style>
+</head>
+<body>${sheetHTML}</body>
+</html>`);
+      printWin.document.close();
+      printWin.onload = () => {
+        setTimeout(() => {
+          printWin.focus();
+          printWin.print();
+        }, 350);
+      };
+    }
+
+    function escapeHTML(str) {
+      return str.replace(/[&<>"']/g, m => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[m]));
+    }
+
+    // Event Listeners
+    document.getElementById('closeModalBtn').onclick = closePreview;
+    previewModal.addEventListener('click', (e) => {
+      if (e.target === previewModal) closePreview();
+    });
+
+    [shopNameInput, shopContactInput, customTitleInput, customBodyInput].forEach(el => {
+      el.addEventListener('input', renderA4Sheet);
+    });
+
+    document.getElementById('filterPills').addEventListener('click', (e) => {
+      if (!e.target.classList.contains('pill')) return;
+      document.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+      e.target.classList.add('active');
+      activeCategory = e.target.dataset.cat;
+      renderGrid();
+    });
+
+    document.getElementById('searchInput').addEventListener('input', renderGrid);
+
+    document.getElementById('themeToggle').onclick = () => {
+      document.body.classList.toggle('dark');
+      document.getElementById('themeToggle').textContent =
+        document.body.classList.contains('dark') ? 'Light Mode' : 'Dark Mode';
+    };
+
+    renderGrid();
+  </script>
+</body>
+</html>
