@@ -580,15 +580,13 @@
       display: block;
     }
 
-    #a4-sheet {
-      --sheet-ink: #000000;
-      --sheet-accent: #000000;
+    .a4-sheet {
       width: 210mm;
       height: 296.5mm;
       min-height: 296.5mm;
       max-height: 296.5mm;
       background: #ffffff;
-      color: var(--sheet-ink);
+      color: #000000;
       padding: 10mm 11mm 7mm;
       margin: 0 auto;
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
@@ -599,15 +597,10 @@
       overflow: hidden;
     }
 
-    #a4-sheet.theme-bw { --sheet-ink: #000000; --sheet-accent: #000000; }
-    #a4-sheet.theme-pink { --sheet-ink: #000000; --sheet-accent: #db2777; }
-    #a4-sheet.theme-green { --sheet-ink: #000000; --sheet-accent: #059669; }
-    #a4-sheet.theme-blue { --sheet-ink: #000000; --sheet-accent: #2563eb; }
-
     .sheet-frame {
-      border: 4.5px solid var(--sheet-ink);
+      border: 4.5px solid #000000;
       border-radius: 14px;
-      flex: 1;
+      height: 270mm;
       padding: 10mm 12mm;
       display: flex;
       flex-direction: column;
@@ -617,7 +610,7 @@
     }
 
     .sheet-header {
-      border: 3.5px solid var(--sheet-accent);
+      border: 3.5px solid #000000;
       border-radius: 10px;
       padding: 10px 18px;
       background: #ffffff;
@@ -627,14 +620,14 @@
       font-size: 32pt;
       font-weight: 800;
       line-height: 1.2;
-      color: var(--sheet-accent);
+      color: #000000;
     }
 
     .sheet-header-en {
       font-size: 16pt;
       font-weight: 800;
       letter-spacing: 1.5px;
-      color: var(--sheet-ink);
+      color: #000000;
       margin-top: 2px;
     }
 
@@ -643,7 +636,7 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      color: var(--sheet-accent);
+      color: #000000;
     }
 
     .sheet-graphic svg {
@@ -668,7 +661,7 @@
       font-size: 29pt;
       font-weight: 800;
       line-height: 1.3;
-      color: var(--sheet-accent);
+      color: #000000;
       margin: 8px 0 6px;
     }
 
@@ -676,12 +669,12 @@
       font-size: 17.5pt;
       font-weight: 700;
       line-height: 1.32;
-      color: var(--sheet-ink);
+      color: #000000;
       margin-bottom: 8px;
     }
 
     .sheet-sub-box {
-      border: 3px dashed var(--sheet-accent);
+      border: 3px dashed #000000;
       border-radius: 10px;
       padding: 11px 16px;
       margin: 6px 0;
@@ -692,24 +685,54 @@
       font-size: 18.5pt;
       font-weight: 800;
       line-height: 1.35;
-      color: var(--sheet-ink);
+      color: #000000;
     }
 
     .sheet-sub-en {
       font-size: 13pt;
       font-weight: 700;
-      color: var(--sheet-ink);
+      color: #000000;
       margin-top: 4px;
     }
 
     .sheet-copyright {
-      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
       font-size: 8.5pt;
       font-weight: 600;
       color: #94a3b8;
       margin-top: 4px;
       letter-spacing: 0.3px;
     }
+
+    .sheet-copyright img {
+      width: 15px;
+      height: 15px;
+      border-radius: 3px;
+      object-fit: contain;
+      opacity: 0.8;
+    }
+
+    /* Explicit Theme Colors (White Background, Ink-Saving, html2canvas-safe) */
+    .a4-sheet.theme-pink .sheet-header,
+    .a4-sheet.theme-pink .sheet-sub-box { border-color: #db2777; }
+    .a4-sheet.theme-pink .sheet-header-hi,
+    .a4-sheet.theme-pink .sheet-main-hi,
+    .a4-sheet.theme-pink .sheet-graphic { color: #db2777; }
+
+    .a4-sheet.theme-green .sheet-header,
+    .a4-sheet.theme-green .sheet-sub-box { border-color: #059669; }
+    .a4-sheet.theme-green .sheet-header-hi,
+    .a4-sheet.theme-green .sheet-main-hi,
+    .a4-sheet.theme-green .sheet-graphic { color: #059669; }
+
+    .a4-sheet.theme-blue .sheet-header,
+    .a4-sheet.theme-blue .sheet-sub-box { border-color: #2563eb; }
+    .a4-sheet.theme-blue .sheet-header-hi,
+    .a4-sheet.theme-blue .sheet-main-hi,
+    .a4-sheet.theme-blue .sheet-graphic { color: #2563eb; }
 
     /* Rate List Table inside A4 Sheet */
     .sheet-rate-table {
@@ -735,7 +758,7 @@
     }
 
     .sheet-footer {
-      border-top: 3px solid var(--sheet-ink);
+      border-top: 3px solid #000000;
       padding-top: 10px;
       display: flex;
       justify-content: space-between;
@@ -743,7 +766,7 @@
       gap: 12px;
       font-size: 16pt;
       font-weight: 800;
-      color: var(--sheet-ink);
+      color: #000000;
     }
 
     .bottom-preview-bar {
@@ -850,7 +873,7 @@
         display: block !important;
         overflow: visible !important;
       }
-      #a4-sheet {
+      .a4-sheet {
         width: 210mm !important;
         height: 296.5mm !important;
         min-height: 296.5mm !important;
@@ -891,11 +914,18 @@
 
     <!-- AdSense Top Banner Slot -->
     <div class="ad-slot-wrapper">
-      <div class="ad-label">Advertisement</div>
-      <div class="ad-placeholder">
-        <!-- Replace this block with your Google AdSense Responsive Horizontal Ad Unit -->
-        Google AdSense Responsive Banner (728x90 / Auto)
-      </div>
+      <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9351361840615541"
+          crossorigin="anonymous"></script>
+      <!-- Horizontal Full Size -->
+      <ins class="adsbygoogle"
+          style="display:block"
+          data-ad-client="ca-pub-9351361840615541"
+          data-ad-slot="5893405602"
+          data-ad-format="auto"
+          data-full-width-responsive="true"></ins>
+      <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
     </div>
 
     <!-- Category Filters & Search -->
@@ -915,11 +945,18 @@
 
     <!-- AdSense Mid-Page Banner Slot -->
     <div class="ad-slot-wrapper" style="margin-top: 36px;">
-      <div class="ad-label">Advertisement</div>
-      <div class="ad-placeholder">
-        <!-- Replace this block with your Google AdSense In-Feed / Multiplex Ad Unit -->
-        Google AdSense Responsive Unit
-      </div>
+      <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9351361840615541"
+          crossorigin="anonymous"></script>
+      <!-- Horizontal Full Size -->
+      <ins class="adsbygoogle"
+          style="display:block"
+          data-ad-client="ca-pub-9351361840615541"
+          data-ad-slot="5893405602"
+          data-ad-format="auto"
+          data-full-width-responsive="true"></ins>
+      <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
     </div>
 
     <!-- SEO & Organic Traffic Section -->
@@ -944,18 +981,22 @@
       <!-- Top Action Bar -->
       <div class="preview-toolbar">
         <button class="btn-outline" id="closeModalBtn">&larr; Back to All Posters</button>
-        <div class="toolbar-buttons">
-          <button class="btn-action btn-green" onclick="downloadCurrentPDF()">Download A4 PDF</button>
-          <button class="btn-action btn-primary" onclick="printCurrentSheet()">Print Directly</button>
-        </div>
       </div>
 
       <!-- AdSense Preview Top Slot (With safe 20px spacing from buttons) -->
       <div class="ad-slot-wrapper" style="margin: 20px auto;">
-        <div class="ad-label">Advertisement</div>
-        <div class="ad-placeholder" style="min-height: 70px;">
-          Google AdSense Preview Top Responsive Slot
-        </div>
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9351361840615541"
+            crossorigin="anonymous"></script>
+        <!-- Horizontal Full Size -->
+        <ins class="adsbygoogle"
+            style="display:block"
+            data-ad-client="ca-pub-9351361840615541"
+            data-ad-slot="5893405602"
+            data-ad-format="auto"
+            data-full-width-responsive="true"></ins>
+        <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
       </div>
 
       <!-- Optional Shop Name / Custom Text Editor -->
@@ -989,26 +1030,33 @@
 
       <!-- Full A4 Sheet Preview -->
       <div class="a4-viewport">
-        <div id="a4-sheet">
+        <div id="a4-sheet" class="a4-sheet theme-bw">
           <!-- Dynamically populated A4 poster -->
         </div>
       </div>
 
       <!-- Bottom Action Bar (Right below the A4 preview) -->
       <div class="bottom-preview-bar">
-        <span style="font-size:0.9rem; color:var(--text-muted); font-weight:600;">Ready for A4 Black &amp; White Printing (210mm &times; 297mm)</span>
+        <span style="font-size:0.9rem; color:var(--text-muted); font-weight:600;">Ready for A4 Printing (210mm &times; 297mm)</span>
         <div class="toolbar-buttons">
           <button class="btn-action btn-green" onclick="downloadCurrentPDF()">Download A4 PDF</button>
-          <button class="btn-action btn-primary" onclick="printCurrentSheet()">Print Directly</button>
         </div>
       </div>
 
       <!-- AdSense Preview Bottom Slot -->
       <div class="ad-slot-wrapper" style="margin: 22px auto 4px;">
-        <div class="ad-label">Advertisement</div>
-        <div class="ad-placeholder" style="min-height: 70px;">
-          Google AdSense Preview Bottom Responsive Slot
-        </div>
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9351361840615541"
+            crossorigin="anonymous"></script>
+        <!-- Horizontal Full Size -->
+        <ins class="adsbygoogle"
+            style="display:block"
+            data-ad-client="ca-pub-9351361840615541"
+            data-ad-slot="5893405602"
+            data-ad-format="auto"
+            data-full-width-responsive="true"></ins>
+        <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
       </div>
     </div>
   </div>
@@ -1165,6 +1213,7 @@
     ];
 
     let activeCategory = 'all';
+    let activeSheetTheme = 'bw';
     let currentPoster = POSTERS[0];
 
     const posterGrid = document.getElementById('posterGrid');
@@ -1240,12 +1289,16 @@
       let headerEn = currentPoster.headerEn;
       let bodyHTML = '';
 
+      const themeColors = { bw: '#000000', pink: '#db2777', green: '#059669', blue: '#2563eb' };
+      const accentHex = themeColors[activeSheetTheme] || '#000000';
+      const coloredSvg = (svgStr) => (svgStr || '').replace(/currentColor/g, accentHex);
+
       if (currentPoster.isCustom) {
         const lines = customBodyInput.value.split('\n');
         headerHi = customTitleInput.value || 'आवश्यक सूचना';
         headerEn = 'NOTICE';
         bodyHTML = `
-          <div class="sheet-graphic">${currentPoster.svg}</div>
+          <div class="sheet-graphic">${coloredSvg(currentPoster.svg)}</div>
           <div class="sheet-main-hi" style="font-size:24pt;">${escapeHTML(lines[0] || '')}</div>
           <div class="sheet-main-en" style="font-size:16pt;">${escapeHTML(lines.slice(1).join(' '))}</div>
         `;
@@ -1269,7 +1322,7 @@
         `;
       } else {
         bodyHTML = `
-          <div class="sheet-graphic">${currentPoster.svg}</div>
+          <div class="sheet-graphic">${coloredSvg(currentPoster.svg)}</div>
           <div class="sheet-main-hi">${currentPoster.mainHi}</div>
           <div class="sheet-main-en">${currentPoster.mainEn}</div>
         `;
@@ -1294,10 +1347,11 @@
             <span>${escapeHTML(shopContact)}</span>
           </div>
         </div>
-        <div class="sheet-copyright">&copy; 2026 M-Print &bull; apps.mahsua.com</div>
+        <div class="sheet-copyright"><span style="display:inline-flex;align-items:center;gap:1px;"><img src="../favicon.png" alt="M" crossorigin="anonymous" onerror="this.style.display='none'" /><span>Print</span></span><span>by Mahsua Apps</span></div>
       `;
     }
 
+    let modalAdsLoaded = false;
     function openPreview(poster) {
       currentPoster = poster;
       customTitleWrap.style.display = poster.isCustom ? 'block' : 'none';
@@ -1305,6 +1359,14 @@
       renderA4Sheet();
       previewModal.classList.add('open');
       document.body.style.overflow = 'hidden';
+      if (!modalAdsLoaded) {
+        modalAdsLoaded = true;
+        setTimeout(() => {
+          document.querySelectorAll('.modal-ad-unit').forEach(() => {
+            try { (adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+          });
+        }, 120);
+      }
     }
 
     function closePreview() {
@@ -1313,8 +1375,6 @@
     }
 
     // Print Color Theme Switcher
-    let activeSheetTheme = 'bw';
-    a4Sheet.classList.add('theme-bw');
     document.getElementById('themeSwatches').addEventListener('click', (e) => {
       const btn = e.target.closest('.swatch-btn');
       if (!btn) return;
@@ -1323,13 +1383,14 @@
       activeSheetTheme = btn.dataset.theme;
       a4Sheet.classList.remove('theme-bw', 'theme-pink', 'theme-green', 'theme-blue');
       a4Sheet.classList.add(`theme-${activeSheetTheme}`);
+      renderA4Sheet();
     });
 
     function createExactA4Clone() {
       const element = document.getElementById('a4-sheet');
       const clone = element.cloneNode(true);
       clone.removeAttribute('id');
-      clone.className = `theme-${activeSheetTheme}`;
+      clone.className = `a4-sheet theme-${activeSheetTheme}`;
       clone.style.width = '794px';
       clone.style.height = '1122px';
       clone.style.minHeight = '1122px';
@@ -1337,6 +1398,11 @@
       clone.style.margin = '0';
       clone.style.boxShadow = 'none';
       clone.style.boxSizing = 'border-box';
+      const frame = clone.querySelector('.sheet-frame');
+      if (frame) {
+        frame.style.height = '1020px';
+        frame.style.boxSizing = 'border-box';
+      }
       return clone;
     }
 
@@ -1396,8 +1462,16 @@
     }
 
     function printCurrentSheet() {
-      const sheetHTML = document.getElementById('a4-sheet').outerHTML;
-      const styles = Array.from(document.querySelectorAll('style')).map(s => s.innerHTML).join('\n');
+      const logoUrl = new URL('../favicon.png', window.location.href).href;
+      const sheetClone = document.getElementById('a4-sheet').cloneNode(true);
+      const copyImg = sheetClone.querySelector('.sheet-copyright img');
+      if (copyImg) copyImg.src = logoUrl;
+      const sheetHTML = sheetClone.outerHTML;
+
+      // Strip @media print rules from main page so body > *:not(#previewModal) never hides the popup sheet
+      const rawStyles = Array.from(document.querySelectorAll('style')).map(s => s.innerHTML).join('\n');
+      const cleanStyles = rawStyles.replace(/\/\* Print Media Query[\s\S]*$/m, '');
+
       const printWin = window.open('', '_blank', 'width=850,height=1100');
       if (!printWin) {
         window.print();
@@ -1411,7 +1485,7 @@
   <title>M-Print - ${currentPoster.title}</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <style>
-    ${styles}
+    ${cleanStyles}
     @page { size: A4 portrait; margin: 0; }
     html, body {
       width: 210mm;
@@ -1421,7 +1495,7 @@
       background: #ffffff !important;
       overflow: hidden !important;
     }
-    #a4-sheet {
+    .a4-sheet {
       margin: 0 !important;
       box-shadow: none !important;
     }
@@ -1430,12 +1504,10 @@
 <body>${sheetHTML}</body>
 </html>`);
       printWin.document.close();
-      printWin.onload = () => {
-        setTimeout(() => {
-          printWin.focus();
-          printWin.print();
-        }, 350);
-      };
+      setTimeout(() => {
+        printWin.focus();
+        printWin.print();
+      }, 450);
     }
 
     function escapeHTML(str) {
