@@ -782,6 +782,72 @@
     .a4-sheet.theme-blue .sheet-main-hi,
     .a4-sheet.theme-blue .sheet-graphic { color: #2563eb; }
 
+    /* Detailed Rules Poster inside A4 Sheet */
+    .sheet-rules-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      text-align: left;
+      margin: 4px 0;
+    }
+
+    .sheet-rules-intro {
+      text-align: center;
+      font-size: 11.5pt;
+      font-weight: 700;
+      line-height: 1.35;
+      padding: 6px 12px;
+      border: 2px dashed #000000;
+      border-radius: 8px;
+      background: #ffffff;
+      color: #000000;
+    }
+
+    .sheet-rules-box {
+      border: 2.5px solid #000000;
+      border-radius: 10px;
+      padding: 8px 14px;
+      background: #ffffff;
+    }
+
+    .sheet-rules-title {
+      font-size: 13pt;
+      font-weight: 800;
+      color: #000000;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 3px;
+      margin-bottom: 5px;
+    }
+
+    .sheet-rules-list {
+      padding-left: 18px;
+      margin: 0;
+    }
+
+    .sheet-rules-list li {
+      font-size: 11pt;
+      font-weight: 600;
+      line-height: 1.36;
+      color: #000000;
+      margin-bottom: 3.5px;
+    }
+
+    .sheet-rules-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .a4-sheet.theme-pink .sheet-rules-intro,
+    .a4-sheet.theme-pink .sheet-rules-box { border-color: #db2777; }
+    .a4-sheet.theme-pink .sheet-rules-title { color: #db2777; border-bottom-color: #db2777; }
+
+    .a4-sheet.theme-green .sheet-rules-intro,
+    .a4-sheet.theme-green .sheet-rules-box { border-color: #059669; }
+    .a4-sheet.theme-green .sheet-rules-title { color: #059669; border-bottom-color: #059669; }
+
+    .a4-sheet.theme-blue .sheet-rules-intro,
+    .a4-sheet.theme-blue .sheet-rules-box { border-color: #2563eb; }
+    .a4-sheet.theme-blue .sheet-rules-title { color: #2563eb; border-bottom-color: #2563eb; }
+
     /* Rate List Table inside A4 Sheet */
     .sheet-rate-table {
       width: 100%;
@@ -1409,6 +1475,62 @@
         subEn: 'THANK YOU FOR YOUR BUSINESS.'
       },
       {
+        id: 'no-credit-detailed-rules',
+        category: 'retail',
+        title: 'Strictly No Credit & Shop Rules (उधारी बंद है)',
+        desc: 'Complete Hindi A4 counter rules poster covering mobile recharge, bill payment, print/editing advance & stationery cash/UPI terms.',
+        isRulesPoster: true,
+        headerHi: '🚫 उधारी बंद है',
+        headerEn: 'STRICTLY NO CREDIT • जरूरी सूचना एवं दुकान के नियम',
+        intro: 'कम कीमत और तेज़ सेवा बनाए रखने के लिए सभी कार्य केवल <strong>नकद (Cash) या UPI</strong> भुगतान पर ही किए जाते हैं।',
+        sections: [
+          {
+            title: '1. मोबाइल रिचार्ज, बिल पेमेंट और ऑनलाइन कार्य',
+            items: [
+              'मोबाइल रिचार्ज, बिजली बिल और किसी भी ऑनलाइन आवेदन की फीस <strong>पहले जमा (Advance)</strong> करना अनिवार्य है।',
+              'रिचार्ज और डिजिटल सेवाओं पर <strong>उधारी पूरी तरह बंद</strong> है; कृपया पेमेंट करने के बाद ही काम के लिए कहें।',
+              'सफल रिचार्ज या बिल भुगतान होने के बाद पैसे वापस (Refund) नहीं होंगे, इसलिए नंबर की जांच स्वयं करें।'
+            ]
+          },
+          {
+            title: '2. प्रिंटआउट, फोटोकॉपी और एडिटिंग कार्य',
+            items: [
+              'फोटो एडिटिंग, कार्ड डिज़ाइन या बड़े प्रिंट ऑर्डर शुरू करने से पहले <strong>50% से 100% एडवांस पेमेंट</strong> जरूरी है।',
+              '<strong>पूरा बकाया भुगतान होने के बाद ही फाइनल प्रिंट या फाइल दी जाएगी।</strong>',
+              'प्रिंट या लैमिनेशन से पहले अपनी स्पेलिंग व जानकारी जांच लें; प्रिंट होने के बाद बदलाव की जिम्मेदारी ग्राहक की होगी।'
+            ]
+          },
+          {
+            title: '3. स्टेशनरी, इलेक्ट्रिकल्स एवं सामान्य नियम',
+            items: [
+              'सभी स्टेशनरी और इलेक्ट्रिकल सामान केवल <strong>नकद या UPI</strong> पर उपलब्ध हैं; उधारी का कोई प्रावधान नहीं है।',
+              'खरीदा गया सामान काउंटर छोड़ने से पहले जांच लें; टूटा या इस्तेमाल किया गया सामान वापस नहीं लिया जाएगा।',
+              'कृपया पुराना बकाया हिसाब साफ करने के बाद ही नए काम या सामान के लिए कहें।'
+            ]
+          }
+        ],
+        subHi: '🙏 कृपया उधारी की मांग करके हमें मना करने के लिए मजबूर न करें। धन्यवाद!',
+        subEn: 'ALL SERVICES & GOODS ARE STRICTLY ON CASH OR UPI PAYMENT ONLY.'
+      },
+      {
+        id: 'no-credit-15-days-policy',
+        category: 'retail',
+        compactText: true,
+        title: 'No Credit Policy — 15 Days Due Notice (उधारी बंद है)',
+        desc: 'Hindi & English pending dues notice warning customers to clear credit within 15 days before extra charges apply.',
+        headerHi: 'आवश्यक सूचना',
+        headerEn: 'IMPORTANT NOTICE • NO CREDIT',
+        svg: `<svg width="145" height="145" viewBox="0 0 160 160" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="80" cy="80" r="64" fill="#fff"/>
+                <text x="80" y="108" text-anchor="middle" font-size="84" font-weight="800" fill="currentColor" stroke="none">₹</text>
+                <line x1="34" y1="34" x2="126" y2="126" stroke-width="10"/>
+              </svg>`,
+        mainHi: 'उधारी बंद है। यदि आपने उधारी ली है, तो 15 दिनों में चुका दें, अन्यथा 15 दिन बाद अतिरिक्त शुल्क लिया जाएगा, और भविष्य में उधारी नहीं दी जाएगी।',
+        mainEn: 'Credit is strictly closed. If you have any pending dues, please clear them within 15 days. After 15 days, additional charges will apply and no credit will be given in the future.',
+        subHi: 'पेमेंट केवल नकद (Cash) या UPI से करें',
+        subEn: 'PLEASE PAY VIA CASH OR UPI ONLY'
+      },
+      {
         id: 'verify-before-print',
         category: 'retail',
         title: 'Check Details Before Printing / Submission',
@@ -1809,6 +1931,12 @@
 3. Online B/W: ₹7–₹10<br>
 4. Online Colour: ₹10–₹15
              </div>`
+          : poster.isRulesPoster
+          ? `<div class="mini-hi" style="font-size:8.5px; text-align:left; border:1px solid #000; padding:4px; line-height:1.35;">
+1. रिचार्ज / बिल: Advance अनिवार्य<br>
+2. प्रिंट / एडिटिंग: 50–100% Advance<br>
+3. स्टेशनरी: केवल Cash / UPI
+             </div>`
           : `<div class="mini-icon">${poster.svg}</div>
              <div class="mini-hi">${poster.mainHi}</div>
              <div class="mini-en">${poster.mainEn}</div>`;
@@ -1859,6 +1987,21 @@
           <div class="sheet-main-hi" style="font-size:24pt;">${escapeHTML(lines[0] || '')}</div>
           <div class="sheet-main-en" style="font-size:16pt;">${escapeHTML(lines.slice(1).join(' '))}</div>
         `;
+      } else if (currentPoster.isRulesPoster) {
+        const sectionsHTML = currentPoster.sections.map(sec => `
+          <div class="sheet-rules-box">
+            <div class="sheet-rules-title">${sec.title}</div>
+            <ul class="sheet-rules-list">
+              ${sec.items.map(item => `<li>${item}</li>`).join('')}
+            </ul>
+          </div>
+        `).join('');
+        bodyHTML = `
+          <div class="sheet-rules-wrap">
+            <div class="sheet-rules-intro">${currentPoster.intro}</div>
+            ${sectionsHTML}
+          </div>
+        `;
       } else if (currentPoster.isRateList) {
         const rows = currentPoster.rates.map(r => `
           <tr>
@@ -1877,6 +2020,12 @@
             <tbody>${rows}</tbody>
           </table>
         `;
+      } else if (currentPoster.compactText) {
+        bodyHTML = `
+          <div class="sheet-graphic" style="margin:4px auto 8px;">${coloredSvg(currentPoster.svg).replace('<svg ', '<svg style="width:52mm;max-height:52mm;" ')}</div>
+          <div class="sheet-main-hi" style="font-size:21pt;line-height:1.34;margin:4px 0 6px;">${currentPoster.mainHi}</div>
+          <div class="sheet-main-en" style="font-size:14.5pt;line-height:1.36;margin-bottom:4px;">${currentPoster.mainEn}</div>
+        `;
       } else {
         bodyHTML = `
           <div class="sheet-graphic">${coloredSvg(currentPoster.svg)}</div>
@@ -1894,9 +2043,9 @@
 
           <div>${bodyHTML}</div>
 
-          <div class="sheet-sub-box">
-            <div class="sheet-sub-hi">${currentPoster.subHi}</div>
-            <div class="sheet-sub-en">${currentPoster.subEn}</div>
+          <div class="sheet-sub-box" ${currentPoster.isRulesPoster ? 'style="padding:7px 12px; margin:2px 0;"' : ''}>
+            <div class="sheet-sub-hi" ${currentPoster.isRulesPoster ? 'style="font-size:13.5pt;"' : ''}>${currentPoster.subHi}</div>
+            <div class="sheet-sub-en" ${currentPoster.isRulesPoster ? 'style="font-size:10.5pt;"' : ''}>${currentPoster.subEn}</div>
           </div>
 
           <div class="sheet-footer">

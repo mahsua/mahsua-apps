@@ -1,0 +1,1370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9351361840615541" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-9351361840615541">
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T3YBTXHNJY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-T3YBTXHNJY');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exam Photo &amp; Signature Resizer — SSC, UPSC, NEET &amp; MP Online | Mahsua Apps</title>
+  <meta name="description" content="Free online Exam Photo &amp; Signature Resizer to exact KB and pixel dimensions for SSC, UPSC, NEET, and MP Online (MPESB/MPPSC) forms. Add Name &amp; Date stamp offline in your browser.">
+  <meta name="keywords" content="exam photo resizer, ssc photo resizer 20kb to 50kb, upsc photo signature resize, neet postcard photo maker, mp online photo resizer, name and date on photo generator, signature resize 10kb to 20kb, mahsua apps">
+  <meta name="author" content="Shivam Kushwaha - MAHSUA">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://apps.mahsua.com/exam-photo-resizer/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mahsua Apps">
+  <meta property="og:url" content="https://apps.mahsua.com/exam-photo-resizer/">
+  <meta property="og:title" content="Exam Photo &amp; Signature Resizer — SSC, UPSC, NEET &amp; MP Online">
+  <meta property="og:description" content="Resize photo &amp; signature to exact KB and add Name + Date of Photo (DOP) stamp for SSC, UPSC, NEET, and MP Online forms. 100% private &amp; browser-based.">
+  <meta property="og:image" content="https://apps.mahsua.com/favicon.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Exam Photo &amp; Signature Resizer — SSC, UPSC, NEET &amp; MP Online">
+  <meta name="twitter:description" content="Resize photo &amp; signature to exact KB with Name + Date stamp for Indian government exam forms.">
+  <meta name="twitter:image" content="https://apps.mahsua.com/favicon.png">
+  <link rel="icon" href="../favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Exam Photo & Signature Resizer",
+    "url": "https://apps.mahsua.com/exam-photo-resizer/",
+    "description": "Resize photos and signatures to exact KB and pixel sizes for SSC, UPSC, NEET, and MP Online forms with Name & Date of Photo stamp.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+    "publisher": { "@type": "Organization", "name": "MAHSUA", "url": "https://apps.mahsua.com/" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is my photo uploaded to any server?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. All cropping, Name & Date stamping, and KB compression run 100% locally inside your web browser using HTML5 Canvas. Your photos and signatures never leave your device."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What photo and signature size does SSC require?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Standard SSC applications typically ask for a JPG photo of 3.5 cm x 4.5 cm (20 KB to 50 KB) and a signature of 4.0 cm x 2.0 cm (10 KB to 20 KB). Always verify the latest official notification."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I add Name and Date of Photo (DOP) for NEET or MPESB forms?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Upload your photo, choose your exam preset, turn on the Name & Date Stamp toggle, type your name and select the photo date, then download the stamped JPG directly."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I make my phone signature photo look crisp black and white?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Switch to Signature mode and enable the Clean White Background & Dark Ink enhancer. It brightens shadows and darkens pen strokes so your signature looks scanned."
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg-page: linear-gradient(135deg, #ffe6f0 0%, #e0f3ff 50%, #e6ffe6 100%);
+      --surface: rgba(255, 255, 255, 0.94);
+      --surface-solid: #ffffff;
+      --surface-muted: #f8fafc;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: rgba(148, 163, 184, 0.35);
+      --pink: #ec4899;
+      --blue: #2563eb;
+      --green: #10b981;
+      --amber: #f59e0b;
+      --danger: #ef4444;
+      --radius: 18px;
+      --shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+    }
+
+    body[data-theme="dark"] {
+      --bg-page: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+      --surface: rgba(15, 23, 42, 0.92);
+      --surface-solid: #1e293b;
+      --surface-muted: #0f172a;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: rgba(148, 163, 184, 0.22);
+      --shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-page);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    .glass-grid {
+      background-image:
+        linear-gradient(rgba(236, 72, 153, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(37, 99, 235, 0.07) 1px, transparent 1px);
+      background-size: 26px 26px;
+      min-height: 100vh;
+    }
+
+    body[data-theme="dark"] .glass-grid {
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 18px 40px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+    }
+
+    .nav {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 1.15rem;
+    }
+
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      object-fit: contain;
+    }
+
+    .brand span.grad {
+      background: linear-gradient(135deg, var(--pink), var(--blue));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-solid);
+      color: var(--text);
+      font-size: 0.86rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+
+    .btn-ghost:hover { border-color: var(--blue); color: var(--blue); }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 28px 12px 18px;
+    }
+
+    .badge-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: var(--surface-solid);
+      border: 1px solid var(--border);
+      color: var(--blue);
+    }
+
+    .pill.green { color: #059669; }
+
+    .hero h1 {
+      font-size: clamp(1.65rem, 4vw, 2.5rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      background: linear-gradient(135deg, var(--pink), var(--blue), #059669);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 8px;
+    }
+
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    /* Main Workspace Grid */
+    .workspace {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 20px;
+      margin-top: 18px;
+      align-items: start;
+    }
+
+    @media (max-width: 900px) {
+      .workspace { grid-template-columns: 1fr; }
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(12px);
+    }
+
+    .panel-title {
+      font-size: 1rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Mode Tabs (Photo / Signature) */
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .mode-btn {
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 2px solid var(--border);
+      background: var(--surface-muted);
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+
+    .mode-btn.active {
+      border-color: var(--blue);
+      background: linear-gradient(135deg, rgba(37,99,235,0.12), rgba(236,72,153,0.08));
+      color: var(--blue);
+    }
+
+    /* Preset Grid */
+    .preset-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .preset-btn {
+      text-align: left;
+      padding: 10px 11px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-solid);
+      color: var(--text);
+      cursor: pointer;
+      transition: 0.15s;
+    }
+
+    .preset-btn:hover { border-color: var(--pink); }
+
+    .preset-btn.active {
+      border-color: var(--pink);
+      box-shadow: 0 0 0 2px rgba(236, 72, 153, 0.2);
+      background: rgba(236, 72, 153, 0.06);
+    }
+
+    .preset-btn strong {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 800;
+      margin-bottom: 2px;
+    }
+
+    .preset-btn small {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* Upload Dropzone */
+    .dropzone {
+      display: block;
+      width: 100%;
+      border: 2px dashed var(--blue);
+      border-radius: 14px;
+      padding: 20px 14px;
+      text-align: center;
+      background: rgba(37, 99, 235, 0.04);
+      cursor: pointer;
+      transition: 0.15s;
+      margin-bottom: 16px;
+    }
+
+    .dropzone:hover, .dropzone.dragover {
+      background: rgba(37, 99, 235, 0.1);
+      border-color: var(--pink);
+    }
+
+    .dropzone .icon { font-size: 1.8rem; margin-bottom: 4px; }
+    .dropzone strong { display: block; font-size: 0.94rem; }
+    .dropzone span { font-size: 0.78rem; color: var(--muted); }
+    .dropzone input { display: none; }
+
+    /* Form Controls */
+    .field-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .field-grid.four {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    @media (max-width: 560px) {
+      .field-grid, .field-grid.four { grid-template-columns: 1fr 1fr; }
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .field input[type="text"],
+    .field input[type="number"],
+    .field input[type="date"],
+    .field select {
+      width: 100%;
+      padding: 9px 10px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-solid);
+      color: var(--text);
+      font-size: 0.88rem;
+      font-weight: 600;
+      font-family: inherit;
+    }
+
+    .field input:focus, .field select:focus {
+      outline: none;
+      border-color: var(--blue);
+    }
+
+    .control-box {
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 13px;
+      margin-bottom: 12px;
+    }
+
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .toggle-row input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--pink);
+      cursor: pointer;
+    }
+
+    .slider-row {
+      margin-top: 10px;
+    }
+
+    .slider-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--blue);
+      cursor: pointer;
+    }
+
+    /* Preview Panel */
+    .preview-stage {
+      background: repeating-conic-gradient(#e2e8f0 0% 25%, #f8fafc 0% 50%) 50% / 18px 18px;
+      border-radius: 14px;
+      border: 1.5px solid var(--border);
+      padding: 18px;
+      min-height: 310px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+      overflow: hidden;
+    }
+
+    body[data-theme="dark"] .preview-stage {
+      background: repeating-conic-gradient(#1e293b 0% 25%, #0f172a 0% 50%) 50% / 18px 18px;
+    }
+
+    #previewCanvas {
+      max-width: 100%;
+      max-height: 340px;
+      border-radius: 4px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+      background: #ffffff;
+    }
+
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .stat-card {
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 10px;
+      text-align: center;
+    }
+
+    .stat-card small {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .stat-card strong {
+      font-size: 0.96rem;
+      font-weight: 800;
+    }
+
+    .status-banner {
+      padding: 9px 12px;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      text-align: center;
+    }
+
+    .status-ok { background: rgba(16, 185, 129, 0.14); color: #047857; border: 1px solid rgba(16, 185, 129, 0.35); }
+    .status-warn { background: rgba(245, 158, 11, 0.15); color: #b45309; border: 1px solid rgba(245, 158, 11, 0.35); }
+    body[data-theme="dark"] .status-ok { color: #6ee7b7; }
+    body[data-theme="dark"] .status-warn { color: #fcd34d; }
+
+    .btn-download {
+      width: 100%;
+      padding: 13px 18px;
+      border-radius: 12px;
+      border: none;
+      background: linear-gradient(135deg, var(--blue), var(--pink));
+      color: #ffffff;
+      font-size: 0.98rem;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+      transition: 0.15s;
+    }
+
+    .btn-download:hover { transform: translateY(-1px); opacity: 0.96; }
+    .btn-download:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+    }
+
+    .btn-reset {
+      padding: 13px 15px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-solid);
+      color: var(--text);
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Ad Slots */
+    .ad-box {
+      margin: 22px auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px;
+      text-align: center;
+      min-height: 100px;
+      overflow: hidden;
+    }
+
+    .ad-label {
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    /* SEO & FAQ Sections */
+    .content-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-top: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .content-card h2 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .table-wrap { overflow-x: auto; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      margin-top: 6px;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+    }
+
+    th {
+      background: var(--surface-muted);
+      font-weight: 800;
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .faq-item {
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .faq-item h3 {
+      font-size: 0.94rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .faq-item p {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .note-hi {
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: rgba(236, 72, 153, 0.08);
+      border: 1px solid rgba(236, 72, 153, 0.25);
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      padding: 26px 12px 10px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--blue);
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="glass-grid">
+    <header>
+      <div class="nav">
+        <a href="../index.html" class="brand">
+          <img src="../favicon.png" alt="Mahsua Apps">
+          <span><span class="grad">Exam Photo Resizer</span></span>
+        </a>
+        <div class="nav-actions">
+          <a href="../index.html" class="btn-ghost">← All Apps</a>
+          <button type="button" class="btn-ghost" id="themeToggle">🌙 Dark</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div class="badge-row">
+          <span class="pill green">🔒 100% Private (Browser Only)</span>
+          <span class="pill">⚡ Exact KB Target</span>
+          <span class="pill">📅 Name &amp; Date Stamp</span>
+        </div>
+        <h1>Exam Photo &amp; Signature Resizer</h1>
+        <p>Resize photos and signatures to exact KB &amp; pixel dimensions for <strong>SSC, UPSC, NEET, and MP Online</strong> forms. Add a crisp Name + Date of Photo (DOP) strip and download instantly.</p>
+      </section>
+
+      <div class="workspace">
+        <!-- Controls Panel -->
+        <section class="panel" aria-label="Resizer controls">
+          <div class="panel-title">
+            <span>1. Choose Type &amp; Exam Preset</span>
+            <span id="presetBadge" style="font-size:0.78rem; color:var(--pink); font-weight:800;">SSC Photo</span>
+          </div>
+
+          <div class="mode-tabs">
+            <button type="button" class="mode-btn active" data-mode="photo">🪪 Passport Photo</button>
+            <button type="button" class="mode-btn" data-mode="signature">✍️ Signature</button>
+          </div>
+
+          <div class="preset-grid" id="presetGrid"></div>
+
+          <label class="dropzone" id="dropzone">
+            <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp">
+            <div class="icon">📤</div>
+            <strong id="uploadLabel">Tap to Upload Photo (JPG / PNG / WebP)</strong>
+            <span>or drag &amp; drop here • No image is uploaded to any server</span>
+          </label>
+
+          <!-- Custom Size Inputs -->
+          <div class="control-box" id="customBox" style="display:none;">
+            <div class="field-grid four">
+              <div class="field">
+                <label for="customW">Width (px)</label>
+                <input type="number" id="customW" value="413" min="50" max="3000">
+              </div>
+              <div class="field">
+                <label for="customH">Height (px)</label>
+                <input type="number" id="customH" value="531" min="50" max="3000">
+              </div>
+              <div class="field">
+                <label for="customMinKB">Min KB</label>
+                <input type="number" id="customMinKB" value="20" min="2" max="2000">
+              </div>
+              <div class="field">
+                <label for="customMaxKB">Max KB</label>
+                <input type="number" id="customMaxKB" value="50" min="5" max="5000">
+              </div>
+            </div>
+          </div>
+
+          <!-- Name & Date Stamp Controls (Photo Mode) -->
+          <div class="control-box" id="stampBox">
+            <label class="toggle-row">
+              <span>📅 Add Name &amp; Date of Photo (DOP) Stamp</span>
+              <input type="checkbox" id="enableStamp" checked>
+            </label>
+            <div id="stampFields" style="margin-top:10px;">
+              <div class="field-grid">
+                <div class="field">
+                  <label for="stampName">Candidate Name</label>
+                  <input type="text" id="stampName" placeholder="e.g. RAHUL SHARMA" value="">
+                </div>
+                <div class="field">
+                  <label for="stampDate">Date of Photo (DOP)</label>
+                  <input type="date" id="stampDate">
+                </div>
+              </div>
+              <div class="field-grid">
+                <div class="field">
+                  <label for="stampFormat">Date Format</label>
+                  <select id="stampFormat">
+                    <option value="dd/mm/yyyy">DD/MM/YYYY</option>
+                    <option value="dd-mm-yyyy">DD-MM-YYYY</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="stampPrefix">Date Prefix</label>
+                  <select id="stampPrefix">
+                    <option value="DOP: ">DOP: </option>
+                    <option value="DATE: ">DATE: </option>
+                    <option value="">(No prefix)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Signature Clean-Up Enhancer -->
+          <div class="control-box" id="sigEnhanceBox" style="display:none;">
+            <label class="toggle-row">
+              <span>✨ Clean White Background &amp; Dark Ink</span>
+              <input type="checkbox" id="enableSigClean" checked>
+            </label>
+            <div class="slider-row" id="sigThresholdWrap">
+              <div class="slider-label">
+                <span>Whiteness Threshold</span>
+                <span id="sigThreshVal">155</span>
+              </div>
+              <input type="range" id="sigThreshold" min="90" max="220" value="155">
+            </div>
+          </div>
+
+          <!-- Crop / Zoom / Position Sliders -->
+          <div class="control-box">
+            <div style="font-size:0.84rem; font-weight:800; margin-bottom:4px;">2. Adjust Framing</div>
+            <div class="slider-row">
+              <div class="slider-label"><span>Zoom</span><span id="zoomVal">1.00×</span></div>
+              <input type="range" id="zoomRange" min="1" max="3" step="0.02" value="1">
+            </div>
+            <div class="field-grid" style="margin-top:8px; margin-bottom:0;">
+              <div class="slider-row" style="margin-top:0;">
+                <div class="slider-label"><span>Horizontal (X)</span><span id="panXVal">0%</span></div>
+                <input type="range" id="panXRange" min="-50" max="50" step="1" value="0">
+              </div>
+              <div class="slider-row" style="margin-top:0;">
+                <div class="slider-label"><span>Vertical (Y)</span><span id="panYVal">0%</span></div>
+                <input type="range" id="panYRange" min="-50" max="50" step="1" value="0">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Preview & Download Panel -->
+        <section class="panel" aria-label="Live preview and download">
+          <div class="panel-title">
+            <span>3. Live Preview &amp; Download</span>
+            <span id="targetLabel" style="font-size:0.78rem; color:var(--muted); font-weight:700;">Target: 20–50 KB</span>
+          </div>
+
+          <div class="preview-stage">
+            <canvas id="previewCanvas" width="413" height="531"></canvas>
+          </div>
+
+          <div class="stats-bar">
+            <div class="stat-card">
+              <small>Dimensions</small>
+              <strong id="statDims">413 × 531 px</strong>
+            </div>
+            <div class="stat-card">
+              <small>Output Size</small>
+              <strong id="statKB">— KB</strong>
+            </div>
+            <div class="stat-card">
+              <small>Format</small>
+              <strong>JPG</strong>
+            </div>
+          </div>
+
+          <div id="statusBanner" class="status-banner status-warn">
+            Upload your photo or signature to generate an exact-KB download.
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn-download" id="downloadBtn" disabled>⬇️ Download Exam-Ready JPG</button>
+            <button type="button" class="btn-reset" id="resetBtn" title="Reset framing">↺</button>
+          </div>
+
+          <p class="note-hi">
+            💡 <strong>सुझाव:</strong> यह टूल पूरी तरह आपके मोबाइल/कंप्यूटर के ब्राउज़र में काम करता है। आपकी फोटो या साइन किसी भी सर्वर पर अपलोड नहीं होते।
+          </p>
+        </section>
+      </div>
+
+      <!-- Display Ad Slot 1 (High Visibility below tool workspace) -->
+      <div class="ad-box" aria-label="Advertisement">
+        <div class="ad-label">Advertisement</div>
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-9351361840615541"
+             data-ad-slot="5893405602"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <!-- Preset Reference Table -->
+      <section class="content-card">
+        <h2>Indian Exam Photo &amp; Signature Size Reference Chart</h2>
+        <p style="font-size:0.9rem; color:var(--muted);">Quick reference presets built into this tool. Always double-check the latest official exam notification before final form submission.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Exam / Portal</th>
+                <th>Photo Size</th>
+                <th>Photo KB</th>
+                <th>Signature Size</th>
+                <th>Signature KB</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>SSC (CGL / CHSL / MTS / GD)</strong></td>
+                <td>3.5 × 4.5 cm (413 × 531 px)</td>
+                <td>20 – 50 KB</td>
+                <td>4.0 × 2.0 cm (472 × 236 px)</td>
+                <td>10 – 20 KB</td>
+              </tr>
+              <tr>
+                <td><strong>UPSC (CSE / NDA / CDS)</strong></td>
+                <td>350 × 350 px (Square)</td>
+                <td>20 – 300 KB</td>
+                <td>350 × 350 px (Square)</td>
+                <td>20 – 300 KB</td>
+              </tr>
+              <tr>
+                <td><strong>NEET (UG) Passport</strong></td>
+                <td>3.5 × 4.5 cm (413 × 531 px)</td>
+                <td>10 – 200 KB</td>
+                <td>3.5 × 1.5 cm (413 × 177 px)</td>
+                <td>4 – 30 KB</td>
+              </tr>
+              <tr>
+                <td><strong>NEET (UG) Postcard</strong></td>
+                <td>4 × 6 in (1200 × 1800 px)</td>
+                <td>10 – 200 KB</td>
+                <td>—</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td><strong>MP Online (MPESB / MPPSC)</strong></td>
+                <td>3.5 × 4.5 cm (413 × 531 px)</td>
+                <td>20 – 100 KB</td>
+                <td>6.0 × 2.0 cm (450 × 150 px)</td>
+                <td>10 – 50 KB</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="content-card">
+        <h2>Frequently Asked Questions (FAQ)</h2>
+        <div class="faq-grid">
+          <div class="faq-item">
+            <h3>How does exact-KB compression work?</h3>
+            <p>Our browser script automatically tests multiple JPEG quality levels using binary search so your downloaded JPG lands right inside the preset minimum and maximum KB range without becoming blurry.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Is Name &amp; Date of Photo (DOP) accepted?</h3>
+            <p>Yes. When enabled, a clean white rectangular band is added at the bottom of your photo with bold black uppercase name and photo date—the standard layout used for SSC, NEET, and MP Online/MPESB forms.</p>
+          </div>
+          <div class="faq-item">
+            <h3>My signature photo looks grey. How do I fix it?</h3>
+            <p>Switch to <strong>Signature</strong> mode and keep <strong>Clean White Background &amp; Dark Ink</strong> turned on. Move the Whiteness Threshold slider until the paper turns pure white and your ink looks sharp.</p>
+          </div>
+          <div class="faq-item">
+            <h3>क्या यह मोबाइल पर काम करता है?</h3>
+            <p>जी हाँ! आप सीधे मोबाइल गैलरी या कैमरे से फोटो चुनकर SSC, UPSC, NEET या MP Online के सही साइज में डाउनलोड कर सकते हैं—बिना किसी ऐप इंस्टॉल किए।</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Display Ad Slot 2 -->
+      <div class="ad-box" aria-label="Advertisement">
+        <div class="ad-label">Advertisement</div>
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-9351361840615541"
+             data-ad-slot="6113505792"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <!-- Multiplex Ad Slot -->
+      <div class="ad-box" aria-label="Sponsored content">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-format="autorelaxed"
+             data-ad-client="ca-pub-9351361840615541"
+             data-ad-slot="6104396195"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+    </main>
+
+    <footer>
+      <p>© 2026 <a href="../index.html">Mahsua Apps</a> • Made by MAHSUA • <a href="../print-business-signs/index.html">M Print</a> • <a href="../pdf-tools/index.html">PDF Tools</a> • <a href="../image-tools/index.html">Image Tools</a></p>
+    </footer>
+  </div>
+
+  <script>
+    const PRESETS = {
+      photo: [
+        { id: 'ssc-photo', name: 'SSC Photo', sub: '413×531 px • 20–50 KB', w: 413, h: 531, minKB: 20, maxKB: 50, filename: 'ssc-photo.jpg' },
+        { id: 'upsc-photo', name: 'UPSC Photo', sub: '350×350 px • 20–300 KB', w: 350, h: 350, minKB: 20, maxKB: 300, filename: 'upsc-photo.jpg' },
+        { id: 'neet-passport', name: 'NEET Passport', sub: '413×531 px • 10–200 KB', w: 413, h: 531, minKB: 10, maxKB: 200, filename: 'neet-passport-photo.jpg' },
+        { id: 'neet-postcard', name: 'NEET Postcard', sub: '1200×1800 px • 10–200 KB', w: 1200, h: 1800, minKB: 10, maxKB: 200, filename: 'neet-postcard-4x6.jpg' },
+        { id: 'mponline-photo', name: 'MP Online', sub: '413×531 px • 20–100 KB', w: 413, h: 531, minKB: 20, maxKB: 100, filename: 'mponline-photo.jpg' },
+        { id: 'custom-photo', name: 'Custom Size', sub: 'Set px & KB', w: 413, h: 531, minKB: 20, maxKB: 50, custom: true, filename: 'exam-photo.jpg' }
+      ],
+      signature: [
+        { id: 'ssc-sig', name: 'SSC Sign', sub: '472×236 px • 10–20 KB', w: 472, h: 236, minKB: 10, maxKB: 20, filename: 'ssc-signature.jpg' },
+        { id: 'upsc-sig', name: 'UPSC Sign', sub: '350×350 px • 20–300 KB', w: 350, h: 350, minKB: 20, maxKB: 300, filename: 'upsc-signature.jpg' },
+        { id: 'neet-sig', name: 'NEET Sign', sub: '413×177 px • 4–30 KB', w: 413, h: 177, minKB: 4, maxKB: 30, filename: 'neet-signature.jpg' },
+        { id: 'mponline-sig', name: 'MP Online', sub: '450×150 px • 10–50 KB', w: 450, h: 150, minKB: 10, maxKB: 50, filename: 'mponline-signature.jpg' },
+        { id: 'custom-sig', name: 'Custom Size', sub: 'Set px & KB', w: 450, h: 150, minKB: 10, maxKB: 30, custom: true, filename: 'exam-signature.jpg' }
+      ]
+    };
+
+    let currentMode = 'photo';
+    let currentPreset = PRESETS.photo[0];
+    let uploadedImg = null;
+    let outputBlob = null;
+    let renderTimer = null;
+
+    const canvas = document.getElementById('previewCanvas');
+    const ctx = canvas.getContext('2d');
+    const presetGrid = document.getElementById('presetGrid');
+    const customBox = document.getElementById('customBox');
+    const stampBox = document.getElementById('stampBox');
+    const sigEnhanceBox = document.getElementById('sigEnhanceBox');
+    const dropzone = document.getElementById('dropzone');
+    const fileInput = document.getElementById('fileInput');
+    const downloadBtn = document.getElementById('downloadBtn');
+    const statusBanner = document.getElementById('statusBanner');
+
+    // Theme toggle
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle.addEventListener('click', () => {
+      const isDark = document.body.getAttribute('data-theme') === 'dark';
+      document.body.setAttribute('data-theme', isDark ? 'light' : 'dark');
+      themeToggle.textContent = isDark ? '🌙 Dark' : '☀️ Light';
+    });
+
+    // Default DOP date to today
+    const stampDateEl = document.getElementById('stampDate');
+    const today = new Date();
+    stampDateEl.value = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
+
+    function getActiveSpec() {
+      if (currentPreset.custom) {
+        const w = Math.max(50, Math.min(3000, parseInt(document.getElementById('customW').value, 10) || 413));
+        const h = Math.max(50, Math.min(3000, parseInt(document.getElementById('customH').value, 10) || 531));
+        const minKB = Math.max(2, parseInt(document.getElementById('customMinKB').value, 10) || 10);
+        const maxKB = Math.max(minKB + 1, parseInt(document.getElementById('customMaxKB').value, 10) || 50);
+        return { w, h, minKB, maxKB, filename: currentPreset.filename, name: 'Custom' };
+      }
+      return currentPreset;
+    }
+
+    function renderPresets() {
+      presetGrid.innerHTML = '';
+      PRESETS[currentMode].forEach(p => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'preset-btn' + (p.id === currentPreset.id ? ' active' : '');
+        btn.innerHTML = `<strong>${p.name}</strong><small>${p.sub}</small>`;
+        btn.onclick = () => {
+          currentPreset = p;
+          customBox.style.display = p.custom ? 'block' : 'none';
+          if (p.custom) {
+            document.getElementById('customW').value = p.w;
+            document.getElementById('customH').value = p.h;
+            document.getElementById('customMinKB').value = p.minKB;
+            document.getElementById('customMaxKB').value = p.maxKB;
+          }
+          renderPresets();
+          scheduleRender();
+        };
+        presetGrid.appendChild(btn);
+      });
+      const spec = getActiveSpec();
+      document.getElementById('presetBadge').textContent = spec.name;
+      document.getElementById('targetLabel').textContent = `Target: ${spec.minKB}–${spec.maxKB} KB`;
+      document.getElementById('statDims').textContent = `${spec.w} × ${spec.h} px`;
+    }
+
+    // Mode tabs
+    document.querySelectorAll('.mode-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentMode = btn.dataset.mode;
+        currentPreset = PRESETS[currentMode][0];
+        customBox.style.display = 'none';
+        stampBox.style.display = currentMode === 'photo' ? 'block' : 'none';
+        sigEnhanceBox.style.display = currentMode === 'signature' ? 'block' : 'none';
+        document.getElementById('uploadLabel').textContent = currentMode === 'photo'
+          ? 'Tap to Upload Photo (JPG / PNG / WebP)'
+          : 'Tap to Upload Signature (JPG / PNG / WebP)';
+        renderPresets();
+        scheduleRender();
+      });
+    });
+
+    // File upload
+    function loadImageFile(file) {
+      if (!file || !file.type.startsWith('image/')) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const img = new Image();
+        img.onload = () => {
+          uploadedImg = img;
+          document.getElementById('uploadLabel').textContent = `Loaded: ${file.name} (${img.naturalWidth}×${img.naturalHeight} px)`;
+          scheduleRender();
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    fileInput.addEventListener('change', (e) => loadImageFile(e.target.files[0]));
+    dropzone.addEventListener('dragover', (e) => { e.preventDefault(); dropzone.classList.add('dragover'); });
+    dropzone.addEventListener('dragleave', () => dropzone.classList.remove('dragover'));
+    dropzone.addEventListener('drop', (e) => {
+      e.preventDefault();
+      dropzone.classList.remove('dragover');
+      loadImageFile(e.dataTransfer.files[0]);
+    });
+
+    // Controls listeners
+    ['customW', 'customH', 'customMinKB', 'customMaxKB', 'stampName', 'stampDate', 'stampFormat', 'stampPrefix'].forEach(id => {
+      document.getElementById(id).addEventListener('input', scheduleRender);
+    });
+
+    document.getElementById('enableStamp').addEventListener('change', (e) => {
+      document.getElementById('stampFields').style.display = e.target.checked ? 'block' : 'none';
+      scheduleRender();
+    });
+
+    document.getElementById('enableSigClean').addEventListener('change', (e) => {
+      document.getElementById('sigThresholdWrap').style.display = e.target.checked ? 'block' : 'none';
+      scheduleRender();
+    });
+
+    document.getElementById('sigThreshold').addEventListener('input', (e) => {
+      document.getElementById('sigThreshVal').textContent = e.target.value;
+      scheduleRender();
+    });
+
+    ['zoomRange', 'panXRange', 'panYRange'].forEach(id => {
+      document.getElementById(id).addEventListener('input', () => {
+        document.getElementById('zoomVal').textContent = `${parseFloat(document.getElementById('zoomRange').value).toFixed(2)}×`;
+        document.getElementById('panXVal').textContent = `${document.getElementById('panXRange').value}%`;
+        document.getElementById('panYVal').textContent = `${document.getElementById('panYRange').value}%`;
+        scheduleRender();
+      });
+    });
+
+    document.getElementById('resetBtn').addEventListener('click', () => {
+      document.getElementById('zoomRange').value = 1;
+      document.getElementById('panXRange').value = 0;
+      document.getElementById('panYRange').value = 0;
+      document.getElementById('zoomVal').textContent = '1.00×';
+      document.getElementById('panXVal').textContent = '0%';
+      document.getElementById('panYVal').textContent = '0%';
+      scheduleRender();
+    });
+
+    function formatStampDate(iso, fmt) {
+      if (!iso) return '';
+      const parts = iso.split('-');
+      if (parts.length !== 3) return iso;
+      const sep = fmt === 'dd-mm-yyyy' ? '-' : '/';
+      return `${parts[2]}${sep}${parts[1]}${sep}${parts[0]}`;
+    }
+
+    function drawPlaceholder(spec) {
+      canvas.width = spec.w;
+      canvas.height = spec.h;
+      ctx.fillStyle = '#f8fafc';
+      ctx.fillRect(0, 0, spec.w, spec.h);
+      ctx.strokeStyle = '#94a3b8';
+      ctx.lineWidth = Math.max(2, Math.round(spec.w * 0.008));
+      ctx.setLineDash([10, 8]);
+      ctx.strokeRect(8, 8, spec.w - 16, spec.h - 16);
+      ctx.setLineDash([]);
+      ctx.fillStyle = '#64748b';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      const fontSize = Math.max(14, Math.round(Math.min(spec.w, spec.h) * 0.08));
+      ctx.font = `700 ${fontSize}px Inter, sans-serif`;
+      ctx.fillText(currentMode === 'photo' ? 'UPLOAD PHOTO' : 'UPLOAD SIGNATURE', spec.w / 2, spec.h / 2 - fontSize * 0.5);
+      ctx.font = `600 ${Math.round(fontSize * 0.65)}px Inter, sans-serif`;
+      ctx.fillText(`${spec.w} × ${spec.h} px`, spec.w / 2, spec.h / 2 + fontSize * 0.7);
+    }
+
+    function renderCanvas(spec) {
+      if (!uploadedImg) {
+        drawPlaceholder(spec);
+        outputBlob = null;
+        document.getElementById('statKB').textContent = '— KB';
+        downloadBtn.disabled = true;
+        return;
+      }
+
+      canvas.width = spec.w;
+      canvas.height = spec.h;
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, spec.w, spec.h);
+
+      const useStamp = currentMode === 'photo' && document.getElementById('enableStamp').checked;
+      const nameText = document.getElementById('stampName').value.trim().toUpperCase();
+      const rawDate = document.getElementById('stampDate').value;
+      const fmt = document.getElementById('stampFormat').value;
+      const prefix = document.getElementById('stampPrefix').value;
+      const dateStr = rawDate ? `${prefix}${formatStampDate(rawDate, fmt)}` : '';
+      const hasLines = useStamp && (nameText || dateStr);
+      const stripH = hasLines ? Math.round(spec.h * (nameText && dateStr ? 0.165 : 0.105)) : 0;
+      const photoH = spec.h - stripH;
+
+      // Compute crop box using zoom & pan
+      const zoom = parseFloat(document.getElementById('zoomRange').value) || 1;
+      const panX = parseFloat(document.getElementById('panXRange').value) / 100;
+      const panY = parseFloat(document.getElementById('panYRange').value) / 100;
+
+      const imgRatio = uploadedImg.naturalWidth / uploadedImg.naturalHeight;
+      const targetRatio = spec.w / photoH;
+
+      let drawW, drawH;
+      if (currentMode === 'signature') {
+        // Fit signature cleanly inside canvas without cutting edges
+        if (imgRatio > targetRatio) {
+          drawW = spec.w * zoom;
+          drawH = drawW / imgRatio;
+        } else {
+          drawH = photoH * zoom;
+          drawW = drawH * imgRatio;
+        }
+      } else {
+        // Cover passport photo frame
+        if (imgRatio > targetRatio) {
+          drawH = photoH * zoom;
+          drawW = drawH * imgRatio;
+        } else {
+          drawW = spec.w * zoom;
+          drawH = drawW / imgRatio;
+        }
+      }
+
+      const dx = (spec.w - drawW) / 2 + panX * spec.w;
+      const dy = (photoH - drawH) / 2 + panY * photoH;
+      ctx.drawImage(uploadedImg, dx, dy, drawW, drawH);
+
+      // Optional Signature Background Clean-up
+      if (currentMode === 'signature' && document.getElementById('enableSigClean').checked) {
+        const thresh = parseInt(document.getElementById('sigThreshold').value, 10) || 155;
+        const imgData = ctx.getImageData(0, 0, spec.w, spec.h);
+        const d = imgData.data;
+        for (let i = 0; i < d.length; i += 4) {
+          const lum = 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2];
+          if (lum >= thresh) {
+            d[i] = 255; d[i + 1] = 255; d[i + 2] = 255;
+          } else {
+            const dark = Math.max(0, Math.round((lum / thresh) * 90));
+            d[i] = dark; d[i + 1] = dark; d[i + 2] = dark;
+          }
+        }
+        ctx.putImageData(imgData, 0, 0);
+      }
+
+      // Draw crisp Name + DOP strip
+      if (hasLines) {
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(0, photoH, spec.w, stripH);
+        ctx.strokeStyle = '#000000';
+        ctx.lineWidth = Math.max(1.5, Math.round(spec.h * 0.003));
+        ctx.beginPath();
+        ctx.moveTo(0, photoH);
+        ctx.lineTo(spec.w, photoH);
+        ctx.stroke();
+
+        ctx.fillStyle = '#000000';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        const baseFont = Math.max(12, Math.round(spec.w * 0.056));
+        const fitText = (text, maxW, maxFont) => {
+          let f = maxFont;
+          ctx.font = `800 ${f}px Inter, Arial, sans-serif`;
+          while (f > 9 && ctx.measureText(text).width > maxW) {
+            f -= 1;
+            ctx.font = `800 ${f}px Inter, Arial, sans-serif`;
+          }
+        };
+
+        if (nameText && dateStr) {
+          fitText(nameText, spec.w * 0.92, baseFont);
+          ctx.fillText(nameText, spec.w / 2, photoH + stripH * 0.34);
+          fitText(dateStr, spec.w * 0.92, Math.round(baseFont * 0.9));
+          ctx.fillText(dateStr, spec.w / 2, photoH + stripH * 0.72);
+        } else {
+          const single = nameText || dateStr;
+          fitText(single, spec.w * 0.92, baseFont);
+          ctx.fillText(single, spec.w / 2, photoH + stripH * 0.52);
+        }
+      }
+
+      compressToTargetKB(spec);
+    }
+
+    function canvasToBlob(quality) {
+      return new Promise(resolve => canvas.toBlob(resolve, 'image/jpeg', quality));
+    }
+
+    async function compressToTargetKB(spec) {
+      const targetMax = spec.maxKB * 1024;
+      const targetMin = spec.minKB * 1024;
+      let low = 0.08, high = 0.98;
+      let bestBlob = await canvasToBlob(0.85);
+
+      if (bestBlob.size > targetMax) {
+        // Binary search downward to fit <= maxKB
+        for (let i = 0; i < 9; i++) {
+          const mid = (low + high) / 2;
+          const b = await canvasToBlob(mid);
+          if (b.size <= targetMax) {
+            bestBlob = b;
+            low = mid;
+          } else {
+            high = mid;
+          }
+        }
+        if (bestBlob.size > targetMax) bestBlob = await canvasToBlob(0.08);
+      } else if (bestBlob.size < targetMin) {
+        // Push quality up to reach >= minKB if possible
+        const hiBlob = await canvasToBlob(0.99);
+        if (hiBlob.size <= targetMax) {
+          bestBlob = hiBlob;
+        }
+      }
+
+      outputBlob = bestBlob;
+      const kb = (bestBlob.size / 1024).toFixed(1);
+      document.getElementById('statKB').textContent = `${kb} KB`;
+      downloadBtn.disabled = false;
+
+      if (bestBlob.size >= targetMin && bestBlob.size <= targetMax) {
+        statusBanner.className = 'status-banner status-ok';
+        statusBanner.textContent = `✅ Ready! ${kb} KB is inside ${spec.minKB}–${spec.maxKB} KB (${spec.w}×${spec.h} px).`;
+      } else if (bestBlob.size < targetMin) {
+        statusBanner.className = 'status-banner status-warn';
+        statusBanner.textContent = `⚠️ Output is ${kb} KB (below ${spec.minKB} KB minimum at max JPG quality — try a larger pixel preset or add more photo detail).`;
+      } else {
+        statusBanner.className = 'status-banner status-warn';
+        statusBanner.textContent = `⚠️ Output is ${kb} KB (slightly above ${spec.maxKB} KB — try reducing dimensions in Custom mode).`;
+      }
+    }
+
+    function scheduleRender() {
+      const spec = getActiveSpec();
+      document.getElementById('presetBadge').textContent = spec.name;
+      document.getElementById('targetLabel').textContent = `Target: ${spec.minKB}–${spec.maxKB} KB`;
+      document.getElementById('statDims').textContent = `${spec.w} × ${spec.h} px`;
+      clearTimeout(renderTimer);
+      renderTimer = setTimeout(() => renderCanvas(spec), 60);
+    }
+
+    downloadBtn.addEventListener('click', () => {
+      if (!outputBlob) return;
+      const spec = getActiveSpec();
+      const url = URL.createObjectURL(outputBlob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = spec.filename || 'exam-photo.jpg';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
+
+    // Init
+    renderPresets();
+    drawPlaceholder(getActiveSpec());
+  </script>
+</body>
+</html>
